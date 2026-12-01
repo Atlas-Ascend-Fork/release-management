@@ -67,77 +67,77 @@ CANN 9.3.0-beta.2包含Toolkit包、算子包（ops）、加速库（NNAL）3个
     </tr>
     <tr>
       <td>cann-dflow-executor</td>
-      <td><a href="https://gitcode.com/cann/ge/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/ge/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-ge-compiler</td>
-      <td><a href="https://gitcode.com/cann/ge/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/ge/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-ge-executor</td>
-      <td><a href="https://gitcode.com/cann/ge/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/ge/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-graph-autofusion</td>
-      <td><a href="https://gitcode.com/cann/graph-autofusion/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/graph-autofusion/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-hcomm</td>
-      <td><a href="https://gitcode.com/cann/hcomm/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/hcomm/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-metadef</td>
-      <td><a href="https://gitcode.com/cann/metadef/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/metadef/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-ncs</td>
-      <td>9.3.0-beta.1</td>
+      <td>9.3.0-beta.2</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-npu-runtime</td>
-      <td><a href="https://gitcode.com/cann/runtime/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/runtime/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-oam-tools</td>
-      <td><a href="https://gitcode.com/cann/oam-tools/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/oam-tools/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-opbase</td>
-      <td><a href="https://gitcode.com/cann/opbase/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/opbase/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
    <tr>
       <td>cann-pto-as</td>
-      <td>9.3.0-beta.1</td>
+      <td>9.3.0-beta.2</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-pto-isa</td>
-      <td><a href="https://gitcode.com/cann/pto-isa/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/pto-isa/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
      <tr>
       <td>cann-pypto</td>
-      <td><a href="https://gitcode.com/cann/pypto/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/pypto/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-tbe-tik</td>
-      <td>9.3.0-beta.1</td>
+      <td>9.3.0-beta.2</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-simulator</td>
-      <td>9.3.0-beta.1</td>
+      <td>9.3.0-beta.2</td>
       <td>arm/x86</td>
     </tr>
     <tr>
@@ -147,74 +147,74 @@ CANN 9.3.0-beta.2包含Toolkit包、算子包（ops）、加速库（NNAL）3个
     </tr>
     <tr>
       <td>pyACL</td>
-      <td>9.3.0-beta.1</td>
+      <td>9.3.0-beta.2</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>test-ops</td>
-      <td>9.3.0-beta.1</td>
+      <td>9.3.0-beta.2</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td rowspan="10">算子包（ops）</td>
       <td>cann-dvpp</td>
-      <td>9.3.0-beta.1</td>
+      <td>9.3.0-beta.2</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-opbase</td>
-      <td><a href="https://gitcode.com/cann/opbase/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/opbase/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-legacy</td>
-      <td>9.3.0-beta.1</td>
+      <td>9.3.0-beta.2</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-hccl</td>
-      <td><a href="https://gitcode.com/cann/hccl/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/hccl/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-hixl</td>
-      <td><a href="https://gitcode.com/cann/hixl/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/hixl/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-cv</td>
-      <td><a href="https://gitcode.com/cann/ops-cv/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/ops-cv/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-math</td>
-      <td><a href="https://gitcode.com/cann/ops-math/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/ops-math/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-nn</td>
-      <td><a href="https://gitcode.com/cann/ops-nn/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/ops-nn/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-transformer</td>
-      <td><a href="https://gitcode.com/cann/ops-transformer/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/ops-transformer/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-ras</td>
-      <td><a href="https://gitcode.com/cann/ops-ras/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/ops-ras/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td rowspan="2">加速库（NNAL）</td>
       <td>atb</td>
-      <td><a href="https://gitcode.com/cann/ascend-transformer-boost/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/ascend-transformer-boost/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>sip</td>
-      <td><a href="https://gitcode.com/cann/sip/tags/v9.3.0-beta.1">9.3.0-beta.1</a></td>
+      <td><a href="https://gitcode.com/cann/sip/tags/v9.3.0-beta.2">9.3.0-beta.2</a></td>
       <td>arm/x86</td>
     </tr>
   </tbody>
@@ -224,18 +224,19 @@ CANN 9.3.0-beta.2包含Toolkit包、算子包（ops）、加速库（NNAL）3个
 
 | ops版本                                                      | 配套toolkit版本                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| [ascend-cann-ops 9.3.0-beta.1](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0-beta.1) | [ascend-cann-toolkit 9.3.0-beta.1](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0-beta.1) |
+| [ascend-cann-ops 9.3.0-beta.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0-beta.2) | [ascend-cann-toolkit 9.3.0-beta.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0-beta.2) |
 
 ### CANN ops组合包内可独立升级子包配套关系
 
 | CANN子包版本                                                 | 版本源码标签                                                 | 配套CANN版本      |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ----------------- |
-| [cann-ops-math 9.3.0-beta.1](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.1/) | [v9.3.0-beta.1](https://gitcode.com/cann/ops-math/tags/v9.3.0-beta.1) | CANN 9.3.0-beta.1 |
-| [cann-ops-nn 9.3.0-beta.1](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.1/) | [v9.3.0-beta.1](https://gitcode.com/cann/ops-nn/tags/v9.3.0-beta.1) | CANN 9.3.0-beta.1 |
-| [cann-ops-cv 9.3.0-beta.1](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.1/) | [v9.3.0-beta.1](https://gitcode.com/cann/ops-cv/tags/v9.3.0-beta.1) | CANN 9.3.0-beta.1 |
-| [cann-ops-transformer 9.3.0-beta.1](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.1/) | [v9.3.0-beta.1](https://gitcode.com/cann/ops-transformer/tags/v9.3.0-beta.1) | CANN 9.3.0-beta.1 |
-| [cann-hccl 9.3.0-beta.1](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.1/) | [v9.3.0-beta.1](https://gitcode.com/cann/hccl/tags/v9.3.0-beta.1) | CANN 9.3.0-beta.1 |
-| [cann-hixl 9.3.0-beta.1](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.1/) | [v9.3.0-beta.1](https://gitcode.com/cann/hixl/tags/v9.3.0-beta.1) | CANN 9.3.0-beta.1 |
+| [cann-ops-math 9.3.0-beta.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.2/) | [v9.3.0-beta.2](https://gitcode.com/cann/ops-math/tags/v9.3.0-beta.2) | CANN 9.3.0-beta.2 |
+| [cann-ops-nn 9.3.0-beta.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.2/) | [v9.3.0-beta.2](https://gitcode.com/cann/ops-nn/tags/v9.3.0-beta.2) | CANN 9.3.0-beta.2 |
+| [cann-ops-cv 9.3.0-beta.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.2/) | [v9.3.0-beta.2](https://gitcode.com/cann/ops-cv/tags/v9.3.0-beta.2) | CANN 9.3.0-beta.2 |
+| [cann-ops-transformer 9.3.0-beta.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.2/) | [v9.3.0-beta.2](https://gitcode.com/cann/ops-transformer/tags/v9.3.0-beta.2) | CANN 9.3.0-beta.2 |
+| [cann-ops-ras 9.3.0-beta.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.2/) | [v9.3.0-beta.2](https://gitcode.com/cann/ops-ras/tags/v9.3.0-beta.2) | CANN 9.3.0-beta.2 |
+| [cann-hccl 9.3.0-beta.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.2/) | [v9.3.0-beta.2](https://gitcode.com/cann/hccl/tags/v9.3.0-beta.2) | CANN 9.3.0-beta.2 |
+| [cann-hixl 9.3.0-beta.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0-beta.2/) | [v9.3.0-beta.2](https://gitcode.com/cann/hixl/tags/v9.3.0-beta.2) | CANN 9.3.0-beta.2 |
 
 子包独立升级的具体操作请参考[子包独立升级](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/910/softwareinst/instg/instg_0030.html)。
 <!-- end id1 -->
