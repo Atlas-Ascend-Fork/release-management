@@ -65,7 +65,7 @@
 - transformer相关算子在Atlas A3系列产品上能力完善：
   - [MC2 dispatch和combine算子支撑性能维测能力、类deepep接口和扩展泛化能力:moe_distribute_dispatch](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.1/mc2/moe_distribute_dispatch_v2/README.md)。
   - [SparseFlashAttentionGrad算子能力强化，支持确定性计算等:sparse_flash_attention_grad](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.1/attention/sparse_flash_attention_grad/docs/aclnnSparseFlashAttentionGrad.md)。
-  - [SparseFlashAttentionGrad算子能力强化，支持确定性计算等:incre_flash_attention](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.1/attention/incre_flash_attention/README.md)。
+  - [IncreFlashAttention算子能力强化，支持确定性计算等:incre_flash_attention](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.1/attention/incre_flash_attention/README.md)。
   - [MoeInitRoutingV2等算子能力强化，支持int4和smoothquant等:moe_init_routing_v2](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.1/moe/moe_init_routing_v2/README.md)。
 
 - transformer相关算子在Atlas A2系列产品上能力完善：
