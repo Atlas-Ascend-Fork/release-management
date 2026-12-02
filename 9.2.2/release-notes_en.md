@@ -1,4 +1,4 @@
-# CANN 9.2.2 Version Description
+# CANN 9.2.2 Release Notes
 <!-- npu="950,A3,910b,910,310p,310b" id1 -->
 <!-- md-trans-meta sourceCommit=unknown translatedAt=2026-11-28T09:32:15.262Z pushedAt=2026-11-30T02:30:51.124Z nl=1 -->
 
