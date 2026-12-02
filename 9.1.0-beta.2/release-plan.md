@@ -1,5 +1,5 @@
 # Release plan
-|Stange name|Begin time|End time|
+|Stage name|Begin time|End time|
 |:----------|:---------|:-------|
 |Collect feature|2026/04/01|2026/04/30|
 |Develop|2026/05/06|2026/06/05|
