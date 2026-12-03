@@ -243,13 +243,16 @@ CANN 9.3.0-beta.2包含Toolkit包、算子包（ops）、加速库（NNAL）3个
 <!-- npu="950" id3 -->
 ## 关键特性
 
-- ****
+- **ACL Graph 支持 External Event 动态更新与计时。更新后的事件在下一次图重放时生效，用户可测量两个计时事件之间的耗时。点击[查看详情](https://gitcode.com/cann/runtime/pull/4829)。**
 <!-- end id3 -->
 
 <!-- npu="A3,910b" id2 -->
 ## 新增特性
 
+### 运行时
 
+- ACL Graph 支持动态更新 External Event 记录任务关联的 Event，更新在下一次图执行时生效。External Event 支持测量两个计时 Event 之间的耗时（[!4829](https://gitcode.com/cann/runtime/pull/4829)）。
+- 快照备份和恢复接口新增控制参数，可配置是否备份和恢复可选的 NPU 内存。训练场景可通过 checkpoint 恢复训练数据，跳过这部分内存的备份和恢复。推理场景可利用 NPU 内存备份实现快速恢复（[!6205](https://gitcode.com/cann/runtime/pull/6205)）。
 <!-- end id2 -->
 
 <!-- npu="950,A3,910b,910,310p,310b" id4 -->
