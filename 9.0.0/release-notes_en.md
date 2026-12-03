@@ -97,12 +97,12 @@ HCCL supports the batch communication combination mechanism (HcclGroupStart and 
   - [SingleLayerLstmGrad operator ] ([!796](https://gitcode.com/cann/ops-nn/pull/796)).
   - [ThnnFusedLstmCell operator] ([!1999](https://gitcode.com/cann/ops-nn/pull/1999)).
 - Low-bit operators and fused operators supported more data types, such as fp8/mxfp8/hifp8/mxfp4, and different quantization and combination modes, such as per-tensor/per-channel/per-token/per-group/per-block.
-  - [Fully quantized fused operator: quant_batch_matmul_v4](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/matmul/quant_batch_matmul_v4/README.md).
-  - [Fake-quantization fused operator: weight_quant_batch_matmul_v2](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/matmul/weight_quant_batch_matmul_v2/README.md).
-  - [mx dynamic quantization operator: dynamic_mx_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/quant/dynamic_mx_quant/README.md).
-  - [Dynamic quantization operator of the non-mx type: dynamic_quant_v2](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/quant/dynamic_quant_v2/README.md).
-  - [Dynamic quantization operator of the mx type: grouped_dynamic_mx_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/quant/grouped_dynamic_mx_quant/README.md).
-  - [Dynamic quantization operator of the non-mx type: grouped_dynamic_block_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/quant/grouped_dynamic_block_quant/README.md).
+  - [Fully quantized fused operator: quant_batch_matmul_v4](https://gitcode.com/cann/ops-nn/blob/9.0.0/matmul/quant_batch_matmul_v4/README.md).
+  - [Fake-quantization fused operator: weight_quant_batch_matmul_v2](https://gitcode.com/cann/ops-nn/blob/9.0.0/matmul/weight_quant_batch_matmul_v2/README.md).
+  - [mx dynamic quantization operator: dynamic_mx_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0/quant/dynamic_mx_quant/README.md).
+  - [Dynamic quantization operator of the non-mx type: dynamic_quant_v2](https://gitcode.com/cann/ops-nn/blob/9.0.0/quant/dynamic_quant_v2/README.md).
+  - [Dynamic quantization operator of the mx type: grouped_dynamic_mx_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0/quant/grouped_dynamic_mx_quant/README.md).
+  - [Dynamic quantization operator of the non-mx type: grouped_dynamic_block_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0/quant/grouped_dynamic_block_quant/README.md).
 - Open source operators supported Ascend 950PR:
   - Operator project adaptation([!450](https://gitcode.com/cann/ops-nn/pull/450)).
   - LogSigmoid([!1837](https://gitcode.com/cann/ops-nn/pull/1837)).
@@ -136,11 +136,11 @@ HCCL supports the batch communication combination mechanism (HcclGroupStart and 
 #### ops-transformer
 
 - The capabilities of transformer-related operators on the Atlas A3 products are improved as follows:
-  - [MC2 dispatch and combine operators supported directly driving RoCE through AI-V: moe_distribute_dispatch](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.1/mc2/moe_distribute_dispatch_v2/README.md).
-  - [RoPE supports operator generalization mrope_section](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.2/posembedding/rope_with_sin_cos_cache/README.md).
-  - [Enhanced BlockSparseAttention operator](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.2/attention/block_sparse_attention/README.md).
-  - [Enhanced GroupedMatmulSwigluQuantV2 operator to support A4W4 dynamic tiling optimization](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.2/gmm/grouped_matmul_swiglu_quant_v2/README.md).
-  - [Enhanced GroupedMatmul operator: A4W4 supports NZ transpose dynamic tiling optimization](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.2/gmm/grouped_matmul/README.md).
+  - [MC2 dispatch and combine operators supported directly driving RoCE through AI-V: moe_distribute_dispatch](https://gitcode.com/cann/ops-transformer/blob/9.0.0/mc2/moe_distribute_dispatch_v2/README.md).
+  - [RoPE supports operator generalization mrope_section](https://gitcode.com/cann/ops-transformer/blob/9.0.0/posembedding/rope_with_sin_cos_cache/README.md).
+  - [Enhanced BlockSparseAttention operator](https://gitcode.com/cann/ops-transformer/blob/9.0.0/attention/block_sparse_attention/README.md).
+  - [Enhanced GroupedMatmulSwigluQuantV2 operator to support A4W4 dynamic tiling optimization](https://gitcode.com/cann/ops-transformer/blob/9.0.0/gmm/grouped_matmul_swiglu_quant_v2/README.md).
+  - [Enhanced GroupedMatmul operator: A4W4 supports NZ transpose dynamic tiling optimization](https://gitcode.com/cann/ops-transformer/blob/9.0.0/gmm/grouped_matmul/README.md).
 - DSA operators supported deterministic computation. Operators such as SparseFlashAttentionGrad, LightningIndexerGrad, and DenseLightningIndexerGradKLLoss supported deterministic computation. For DeepSeek V3.2 model training, deterministic computation is enabled, and the attention part can ensure that the results of multiple executions with the same input are consistent.
 - Added MatmulAllToAll and AllToAllMatmul operators. For models trained using Ulysses parallelism with ultra-long sequences of M-level, these operators can improve the model performance.
 - GmmSwigluQuantV2 supported the i4 input and i8 output and dynamic tiling optimization for A4W4. Gmm A4W4 supported dynamic tiling optimization for NZ transpose.

@@ -96,12 +96,12 @@ CANN新增适配Ascend 950PR（Atlas 350加速卡）开源并新增相关重点�
   - [SingleLayerLstmGrad算子]（[!796](https://gitcode.com/cann/ops-nn/pull/796)）。
   - [ThnnFusedLstmCell算子]（[!1999](https://gitcode.com/cann/ops-nn/pull/1999)）。
 - 低bit类算子和融合算子支持更多数据类型：fp8/mxfp8/hifp8/mxfp4等，并支持pertensor/perchannel/pertoken/pergroup/perblock等不同量化和组合方式：
-  - [全量化融合算子:quant_batch_matmul_v4](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/matmul/quant_batch_matmul_v4/README.md)。
-  - [伪量化融合算子:weight_quant_batch_matmul_v2](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/matmul/weight_quant_batch_matmul_v2/README.md)。
-  - [mx动态量化算子:dynamic_mx_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/quant/dynamic_mx_quant/README.md)。
-  - [非mx动态量化算子:dynamic_quant_v2](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/quant/dynamic_quant_v2/README.md)。
-  - [mx动态量化算子:grouped_dynamic_mx_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/quant/grouped_dynamic_mx_quant/README.md)。
-  - [非mx动态量化算子:grouped_dynamic_block_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0-beta.1/quant/grouped_dynamic_block_quant/README.md)。
+  - [全量化融合算子:quant_batch_matmul_v4](https://gitcode.com/cann/ops-nn/blob/9.0.0/matmul/quant_batch_matmul_v4/README.md)。
+  - [伪量化融合算子:weight_quant_batch_matmul_v2](https://gitcode.com/cann/ops-nn/blob/9.0.0/matmul/weight_quant_batch_matmul_v2/README.md)。
+  - [mx动态量化算子:dynamic_mx_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0/quant/dynamic_mx_quant/README.md)。
+  - [非mx动态量化算子:dynamic_quant_v2](https://gitcode.com/cann/ops-nn/blob/9.0.0/quant/dynamic_quant_v2/README.md)。
+  - [mx动态量化算子:grouped_dynamic_mx_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0/quant/grouped_dynamic_mx_quant/README.md)。
+  - [非mx动态量化算子:grouped_dynamic_block_quant](https://gitcode.com/cann/ops-nn/blob/9.0.0/quant/grouped_dynamic_block_quant/README.md)。
 - 开源算子支持Ascend 950PR:
   - 算子工程适配（[!450](https://gitcode.com/cann/ops-nn/pull/450)）。
   - LogSigmoid（[!1837](https://gitcode.com/cann/ops-nn/pull/1837)）。
@@ -135,11 +135,11 @@ CANN新增适配Ascend 950PR（Atlas 350加速卡）开源并新增相关重点�
 #### ops-transformer库
 
 - transformer相关算子在Atlas A3系列产品上能力完善：
-  - [MC2 dispatch和combine算子支撑Aiv直驱Roce能力:moe_distribute_dispatch](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.1/mc2/moe_distribute_dispatch_v2/README.md)。
-  - [Rope 支持算子泛化mrope_section](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.2/posembedding/rope_with_sin_cos_cache/README.md)。
-  - [BlockSparseAttention算子能力增强](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.2/attention/block_sparse_attention/README.md)。
-  - [GroupedMatmulSwigluQuantV2算子能力增强支持A4W4动态分块优化](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.2/gmm/grouped_matmul_swiglu_quant_v2/README.md)。
-  - [GroupedMatmul算子能力增强A4W4支持NZ转置动态分块优化](https://gitcode.com/cann/ops-transformer/blob/9.0.0-beta.2/gmm/grouped_matmul/README.md)。
+  - [MC2 dispatch和combine算子支撑Aiv直驱Roce能力:moe_distribute_dispatch](https://gitcode.com/cann/ops-transformer/blob/9.0.0/mc2/moe_distribute_dispatch_v2/README.md)。
+  - [Rope 支持算子泛化mrope_section](https://gitcode.com/cann/ops-transformer/blob/9.0.0/posembedding/rope_with_sin_cos_cache/README.md)。
+  - [BlockSparseAttention算子能力增强](https://gitcode.com/cann/ops-transformer/blob/9.0.0/attention/block_sparse_attention/README.md)。
+  - [GroupedMatmulSwigluQuantV2算子能力增强支持A4W4动态分块优化](https://gitcode.com/cann/ops-transformer/blob/9.0.0/gmm/grouped_matmul_swiglu_quant_v2/README.md)。
+  - [GroupedMatmul算子能力增强A4W4支持NZ转置动态分块优化](https://gitcode.com/cann/ops-transformer/blob/9.0.0/gmm/grouped_matmul/README.md)。
 - DSA系列算子支持确定性计算。SparseFlashAttentionGrad、LightningIndexerGrad、DenseLightningIndexerGradKLLoss等算子支持确定性计算。对于DeepSeekV3.2模型训练，开启确定性计算，Attention部分可保证相同输入多次执行结果一致。
 - 新增MatmulAllToAll、AllToAllMatmul通算融合算子。对于采用Ulysses并行的M级超长序列训练模型，使用该算子可提升模型性能。
 - GmmSwigluQuantV2 支持i4进i8出、A4W4动态分块优化。Gmm A4W4 支持NZ转置 动态分块优化
