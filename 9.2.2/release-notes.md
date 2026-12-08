@@ -95,7 +95,7 @@ CANN与Ascend HDK版本兼容
 
 ### CANN组合配套关系
 
-CANN 9.2.2包含Toolkit包、算子包（ops）、加速库（NNAL）3个组合包。CANN组合包与子包的配套关系如下，其中6个子包支持独立升级，用户可根据需求灵活安装。
+CANN 9.2.2包含Toolkit包、算子包（ops）、加速库（NNAL）3个组合包。CANN组合包与子包的配套关系如下，其中7个子包支持独立升级，用户可根据需求灵活安装。
 
 <table>
   <thead>
@@ -314,6 +314,7 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 | [cann-ops-transformer 9.2.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.2/) | [v9.2.2](https://gitcode.com/cann/ops-transformer/tags/v9.2.2) | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hccl 9.2.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.2/) | [v9.2.2](https://gitcode.com/cann/hccl/tags/v9.2.2)          | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hixl 9.2.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.2/) | [v9.2.2](https://gitcode.com/cann/hixl/tags/v9.2.2)          | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
+| [cann-ras 9.2.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.2/) | [v9.2.2](https://gitcode.com/cann/ras/tags/v9.2.2)          | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x |
 
 子包独立升级的具体操作请参考[子包独立升级](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/920/softwareinst/instg/instg_0030.html)。要求ops子包版本>=ops组合包版本。
 

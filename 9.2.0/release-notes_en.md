@@ -35,7 +35,7 @@ CANN and Ascend HDK Version Compatibility
   </colgroup>
   <thead>
     <tr>
-      <th rowspan="3">CANN</th>
+      <th rowspan="2">CANN</th>
       <th colspan="7">Driver Version (Ascend HDK)</th>
     </tr>
     <tr>
@@ -96,7 +96,7 @@ CANN and Ascend HDK Version Compatibility
 
 ### CANN Combination Compatibility
 
-CANN 9.2.0 contains three combined packages: Toolkit, ops (operator package), and NNAL (acceleration library). The following table lists the matching relationship between the CANN combined packages and their subpackages. Six of the subpackages support independent upgrade and can be flexibly installed as needed.
+CANN 9.2.0 contains three combined packages: Toolkit, ops (operator package), and NNAL (acceleration library). The following table lists the matching relationship between the CANN combined packages and their subpackages. Seven of the subpackages support independent upgrade and can be flexibly installed as needed.
 
 <table>
   <thead>
@@ -315,6 +315,7 @@ The CANN ops package has been decoupled from Toolkit and supports independent up
 | [cann-ops-transformer 9.2.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.0/) | [v9.2.0](https://gitcode.com/cann/ops-transformer/tags/v9.2.0) | CANN 9.2.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hccl 9.2.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.0/) | [v9.2.0](https://gitcode.com/cann/hccl/tags/v9.2.0)          | CANN 9.2.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hixl 9.2.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.0/) | [v9.2.0](https://gitcode.com/cann/hixl/tags/v9.2.0)          | CANN 9.2.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
+| [cann-ras 9.2.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.0/) | [v9.2.0](https://gitcode.com/cann/ras/tags/v9.2.0)          | CANN 9.2.0<br>CANN 9.1.x<br>CANN 9.0.x |
 
 For the specific operations of independent subpackage upgrade, see [Independent Subpackage Upgrade](https://www.hiascend.com/document/detail/en/CANNCommunityEdition/920/softwareinst/instg/instg_0030.html). The ops subpackage version must be greater than or equal to the ops combined package version.
 <!-- end id21 -->

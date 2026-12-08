@@ -1,4 +1,4 @@
-# CANN 9.2.3版本说明书（开发中）
+# CANN 9.2.3版本说明书
 ## 版本下载地址
 <https://www.hiascend.com/cann/download>
 ## 版本配套说明
@@ -30,7 +30,7 @@ CANN与Ascend HDK版本兼容
   </colgroup>
   <thead>
     <tr>
-      <th rowspan="3">CANN</th>
+      <th rowspan="2">CANN</th>
       <th colspan="7">驱动版本（Ascend HDK）</th>
     </tr>
     <tr>
@@ -91,7 +91,7 @@ CANN与Ascend HDK版本兼容
 
 ### CANN组合配套关系
 
-CANN 9.2.3包含Toolkit包、算子包（ops）、加速库（NNAL）3个组合包。CANN组合包与子包的配套关系如下，其中6个子包支持独立升级，用户可根据需求灵活安装。
+CANN 9.2.3包含Toolkit包、算子包（ops）、加速库（NNAL）3个组合包。CANN组合包与子包的配套关系如下，其中7个子包支持独立升级，用户可根据需求灵活安装。
 
 <table>
   <thead>
@@ -310,6 +310,7 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 | [cann-ops-transformer 9.2.3](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.3/) | [v9.2.3](https://gitcode.com/cann/ops-transformer/tags/v9.2.3) | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hccl 9.2.3](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.3/) | [v9.2.3](https://gitcode.com/cann/hccl/tags/v9.2.3)          | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hixl 9.2.3](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.3/) | [v9.2.3](https://gitcode.com/cann/hixl/tags/v9.2.3)          | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
+| [cann-ras 9.2.3](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.3/) | [v9.2.3](https://gitcode.com/cann/ras/tags/v9.2.3)          | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x |
 
 子包独立升级的具体操作请参考[子包独立升级](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/920/softwareinst/instg/instg_0030.html)。要求ops子包版本>=ops组合包版本。
 
@@ -458,6 +459,13 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 <!-- end id1 -->
 
 ## 已修复问题
+
+以下问题在9.2.5版本修复：
+- 修复Ascend950PR&950DT系列产品在多线程开启下概率性出现segment fault的问题([!7162](https://gitcode.com/cann/hcomm/pull/7162))。
+- 修复Atlas A2系列产品在编译工程时生成的soc的py文件未非当前SOC的文件的问题([!17200](https://gitcode.com/cann/ops-nn/pull/17200))。	
+- 修复Ascend950PR&950DT系列产品Dispatch Fullmesh V2模板算子整网运行过程中出现MTE越界的问题([!16781](https://gitcode.com/cann/ops-transformer/pull/16781))。
+- 修复Ascend950PR&950DT系列产品在多线程下开启自动融合的断图功能时，断图符号推导不能读取ge.socVersion的问题([!6489](https://gitcode.com/cann/ge/pull/6489))。
+- 修复Ascend950PR&950DT系列产品在NDR模式通信场景下，跨超节点host dpu（roce）由于时序异常导致偶现精度异常的问题([!4613](https://gitcode.com/cann/hccl/pull/4613))。
 
 以下问题在9.2.3版本修复：
 - 修复Ascend 950PR&950DT系列产品概率出现cpu检测失败的问题([!218](https://gitcode.com/cann/oam-tools-diag/pull/218))。	

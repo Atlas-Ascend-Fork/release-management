@@ -35,7 +35,7 @@ CANN and Ascend HDK Version Compatibility
   </colgroup>
   <thead>
     <tr>
-      <th rowspan="3">CANN</th>
+      <th rowspan="2">CANN</th>
       <th colspan="5">Driver Version (Ascend HDK)</th>
     </tr>
     <tr>
@@ -78,7 +78,7 @@ CANN and Ascend HDK Version Compatibility
 
 ### CANN Combination Compatibility
 
-CANN 9.1.0 contains three combination packages: Toolkit, ops (the operator package), and NNAL (the acceleration library). The compatibility between the CANN combination packages and their subpackages is as follows. Six of the subpackages support independent upgrade, allowing users to install them flexibly based on their needs.
+CANN 9.1.0 contains three combination packages: Toolkit, ops (the operator package), and NNAL (the acceleration library). The compatibility between the CANN combination packages and their subpackages is as follows. Seven of the subpackages support independent upgrade, allowing users to install them flexibly based on their needs.
 
 <table>
   <thead>
@@ -286,6 +286,7 @@ The CANN ops package has been decoupled from Toolkit and supports independent up
 | [cann-ops-transformer 9.1.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.1.0/) | [v9.1.0](https://gitcode.com/cann/ops-transformer/tags/v9.1.0) | CANN 9.1.0<br>CANN 9.0.0<br>CANN 8.5.2 |
 | [cann-hccl 9.1.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.1.0/) | [v9.1.0](https://gitcode.com/cann/hccl/tags/v9.1.0)          | CANN 9.1.0<br>CANN 9.0.0<br>CANN 8.5.2 |
 | [cann-hixl 9.1.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.1.0/) | [v9.1.0](https://gitcode.com/cann/hixl/tags/v9.1.0)          | CANN 9.1.0<br>CANN 9.0.0<br>CANN 8.5.2 |
+| [cann-ras 9.1.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.1.0/) | [v9.1.0](https://gitcode.com/cann/ras/tags/v9.1.0)          | CANN 9.1.0<br>CANN 9.0.x |
 
 For the specific operations of independent subpackage upgrade, see [Independent Subpackage Upgrade](https://www.hiascend.com/document/detail/en/CANNCommunityEdition/910/softwareinst/instg/instg_0030.html).
 
