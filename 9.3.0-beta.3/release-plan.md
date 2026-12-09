@@ -15,5 +15,5 @@
 ## 状态说明：discussion(方案讨论，需求未接受)，developing(开发中)，Testing(测试中)，Accepted(已验收)
 | no | feature                                                                                           | status   | sig            | owner       |
 | :- | :------------------------------------------------------------------------------------------------ | :------- | :------------- | :---------- |
-| 1| 支持在单机或超节点场景下强制使用scale-out通信路径 | accept |hccl | philo|
-| 1| 支持UBMEM在8P内默认走full-mesh，指定net layer 0时增加报错提示 | accept |hccl | philo|
+| 1| 支持在单机或超节点场景下强制使用scale-out通信路径 | accepted |hccl | philo|
+| 1| 支持UBMEM在8P内默认走full-mesh，指定net layer 0时增加报错提示 | accepted |hccl | philo|
