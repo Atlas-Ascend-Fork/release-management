@@ -30,7 +30,7 @@ CANN与Ascend HDK版本兼容
   </colgroup>
   <thead>
     <tr>
-      <th rowspan="2">CANN</th>
+      <th rowspan="3">CANN</th>
       <th colspan="7">驱动版本（Ascend HDK）</th>
     </tr>
     <tr>
