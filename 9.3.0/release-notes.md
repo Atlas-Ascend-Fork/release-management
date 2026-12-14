@@ -572,6 +572,10 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 - 废弃v1～v4接口，并提供对应的替代接口（[!3710](https://gitcode.com/cann/asc-devkit/pull/3710)）。(参考)
 - 废弃`asc_get_block_num`和`asc_get_block_idx`接口，指引用户使用编译器关键字（[!5216](https://gitcode.com/cann/asc-devkit/pull/5216)）。(参考)
 
+### SIMT API
+
+- 废弃asc/include/simt_api/cpp目录，该目录下的接口均为C++风格的试验性接口。指引用户使用asc/include/simt_api目录下对应的C风格接口（[!8680](https://gitcode.com/cann/asc-devkit/pull/8680)）。（参考）
+
 ### 运行时
 
 **以下目录、文件和接口等在CANN 9.3.0中被标记为废弃，计划在2027.9.30之后的版本删除。**
