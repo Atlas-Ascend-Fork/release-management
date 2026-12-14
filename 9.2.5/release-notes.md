@@ -18,8 +18,9 @@ CANN软件版本配套表
 ## 版本兼容性说明
 
 CANN与Ascend HDK版本兼容
-<table style="table-layout: fixed; width: 900px; text-align:center;">
+<table style="table-layout: fixed; width: 1200px; text-align:center;">
   <colgroup>
+    <col style="width: 150px">
     <col style="width: 150px">
     <col style="width: 150px">
     <col style="width: 150px">
@@ -462,54 +463,54 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 
 以下问题在9.2.5版本修复：
 - 修复Ascend950PR&950DT系列产品在多线程开启下概率性出现segment fault的问题([!7162](https://gitcode.com/cann/hcomm/pull/7162))。
-- 修复Atlas A2系列产品在编译工程时生成的soc的py文件未非当前SOC的文件的问题([!17200](https://gitcode.com/cann/ops-nn/pull/17200))。	
+- 修复Atlas A2系列产品在编译工程时生成的soc的py文件未非当前SOC的文件的问题([!17200](https://gitcode.com/cann/ops-nn/pull/17200))。
 - 修复Ascend950PR&950DT系列产品Dispatch Fullmesh V2模板算子整网运行过程中出现MTE越界的问题([!16781](https://gitcode.com/cann/ops-transformer/pull/16781))。
 - 修复Ascend950PR&950DT系列产品在多线程下开启自动融合的断图功能时，断图符号推导不能读取ge.socVersion的问题([!6489](https://gitcode.com/cann/ge/pull/6489))。
 - 修复Ascend950PR&950DT系列产品在NDR模式通信场景下，跨超节点host dpu（roce）由于时序异常导致偶现精度异常的问题([!4613](https://gitcode.com/cann/hccl/pull/4613))。
 
 以下问题在9.2.3版本修复：
-- 修复Ascend 950PR&950DT系列产品概率出现cpu检测失败的问题([!218](https://gitcode.com/cann/oam-tools-diag/pull/218))。	
-- 修复Atlas A2系列产品和Atlas A3系列产品通过aclnnaddmm接口调用命中mat_mul_v3单核切K+AL1全载模板时的报错问题([!14912](https://gitcode.com/cann/ops-nn/pull/14912))。	
-- 修复Ascend 950PR&950DT系列产品alltoall4M数据量aicpu模式打流过程中，在NPU侧注入单端口down，业务大概率退出异常卡住的问题([!6748](https://gitcode.com/cann/hcomm/pull/6748/diffs))。	
-- 修复Ascend 950PR&950DT系列产品moe_ep_dispatch/moe_ep_combine算子本卡发送未完成epilogue退出的问题([!16577](https://gitcode.com/cann/ops-transformer/pull/16577))。	
-- 修复Ascend 950PR&950DT系列产品，在未挂载1825驱动时RankTable仍然生成L3信息的问题([!6660](https://gitcode.com/cann/hcomm/pull/6660))。	
+- 修复Ascend 950PR&950DT系列产品概率出现cpu检测失败的问题([!218](https://gitcode.com/cann/oam-tools-diag/pull/218))。
+- 修复Atlas A2系列产品和Atlas A3系列产品通过aclnnaddmm接口调用命中mat_mul_v3单核切K+AL1全载模板时的报错问题([!14912](https://gitcode.com/cann/ops-nn/pull/14912))。
+- 修复Ascend 950PR&950DT系列产品alltoall4M数据量aicpu模式打流过程中，在NPU侧注入单端口down，业务大概率退出异常卡住的问题([!6748](https://gitcode.com/cann/hcomm/pull/6748/diffs))。
+- 修复Ascend 950PR&950DT系列产品moe_ep_dispatch/moe_ep_combine算子本卡发送未完成epilogue退出的问题([!16577](https://gitcode.com/cann/ops-transformer/pull/16577))。
+- 修复Ascend 950PR&950DT系列产品，在未挂载1825驱动时RankTable仍然生成L3信息的问题([!6660](https://gitcode.com/cann/hcomm/pull/6660))。
 - 修复Ascend 950PR&950DT系列产品在手动kill一个P节点后导致的core问题([!1544](	https://gitcode.com/cann/hixl/pull/1544))。
-- 修复Ascend 950PR&950DT系列产品框架实现支持超节点内rank id不连续的问题([!6860](https://gitcode.com/cann/hcomm/pull/6860))。	
-- 修复Atlas A2系列产品和Atlas A3系列产品空队列情况下直接解引用导致的core问题([!6891](https://gitcode.com/cann/hcomm/pull/6891))。	
-- 修复Ascend 950PR系列产品在通信域跨PCIE场景下有异常报错日志问题([!6735](https://gitcode.com/cann/hcomm/pull/6735))。	
-- 修复Ascend 950PR系列产品在多通信域跨PCIE场景下，销毁通信域后其它通信域执行集合通信算子失败问题([!6742](https://gitcode.com/cann/hcomm/pull/6742))。	
-- 修复Atlas A2系列产品和Atlas A3系列产品产品通信域初始化时epoll_wait系统调用被信号中断，导致建链失败([!6870](https://gitcode.com/cann/hcomm/pull/6870))。	
-- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品aicpu算子缓存满时的性能劣化问题([!1153](https://gitcode.com/cann/opbase/pull/1153))。	
-- 修复Ascend 950PR&950DT系列产品集合通信小包性能差的问题([!4066](https://gitcode.com/cann/hccl/pull/4066))。	
-- 修复Atlas A2系列产品、Atlas A3系列产品和复Ascend 950PR&950DT系列产品更新脚本so权限丢失的问题([!1234](https://gitcode.com/cann/opbase/pull/1234))。	
-- 修复Ascend 950PR&950DT系列产品在FP32数据类型下执行AllReduce算子且数据量超过4GiB时，因P2P任务拆分未对齐元素大小导致归约元素跨任务劈裂、精度校验失败的问题([!7033](https://gitcode.com/cann/hcomm/pull/7033))。	
+- 修复Ascend 950PR&950DT系列产品框架实现支持超节点内rank id不连续的问题([!6860](https://gitcode.com/cann/hcomm/pull/6860))。
+- 修复Atlas A2系列产品和Atlas A3系列产品空队列情况下直接解引用导致的core问题([!6891](https://gitcode.com/cann/hcomm/pull/6891))。
+- 修复Ascend 950PR系列产品在通信域跨PCIE场景下有异常报错日志问题([!6735](https://gitcode.com/cann/hcomm/pull/6735))。
+- 修复Ascend 950PR系列产品在多通信域跨PCIE场景下，销毁通信域后其它通信域执行集合通信算子失败问题([!6742](https://gitcode.com/cann/hcomm/pull/6742))。
+- 修复Atlas A2系列产品和Atlas A3系列产品产品通信域初始化时epoll_wait系统调用被信号中断，导致建链失败([!6870](https://gitcode.com/cann/hcomm/pull/6870))。
+- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品aicpu算子缓存满时的性能劣化问题([!1153](https://gitcode.com/cann/opbase/pull/1153))。
+- 修复Ascend 950PR&950DT系列产品集合通信小包性能差的问题([!4066](https://gitcode.com/cann/hccl/pull/4066))。
+- 修复Atlas A2系列产品、Atlas A3系列产品和复Ascend 950PR&950DT系列产品更新脚本so权限丢失的问题([!1234](https://gitcode.com/cann/opbase/pull/1234))。
+- 修复Ascend 950PR&950DT系列产品在FP32数据类型下执行AllReduce算子且数据量超过4GiB时，因P2P任务拆分未对齐元素大小导致归约元素跨任务劈裂、精度校验失败的问题([!7033](https://gitcode.com/cann/hcomm/pull/7033))。
 
 以下问题在9.2.2版本修复：
-- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品mc2多卡用例torch-extension接口重复编译导致建链超时的问题([!14186](https://gitcode.com/cann/ops-transformer/pull/14186))。	
-- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品splitd算子输出datatype推导异常导致的算子执行异常问题([!6777](https://gitcode.com/cann/ops-math/pull/6777))。	
-- 修复Ascend 950DT系列产品aclrtMemcpyBatchAsync入参numBatches≥2048执行失败问题([!5888](https://gitcode.com/cann/runtime/pull/5888))。	
-- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品Engram forward 算子图优化阶段数据排布变换导致的算子精度问题([!7040](https://gitcode.com/cann/pypto/pull/7040))。	
-- 修复Atlas A2系列产品、Atlas A3系列产品推理服务下同一地址多次注册，MR泄漏的问题([!6373](https://gitcode.com/cann/hcomm/pull/6373))。	
-- 修复Atlas A2系列产品、Atlas A3系列产品推理服务执行 sleep 拆除 KV 传输链路时，进程异常退出问题([!6182](https://gitcode.com/cann/hcomm/pull/6182))。	
-- 修复Ascend 950DT/PR系列产品CMO任务在PROFILING呈现上与老形态不一致的问题([!6027](https://gitcode.com/cann/runtime/pull/6027))。	
-- 修复Ascend 950DT/PR系列产品HIXL单边通信纯URMA流程因为选错EID导致建链不通的问题([!1423](https://gitcode.com/cann/hixl/pull/1423))。	
-- 修复Ascend 950DT系列产品aclnnEmbeddingRenorm算子精度问题([!13397](https://gitcode.com/cann/ops-nn/pull/13397))。	
-- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品，SK任务启动核数异常时，边界场景获取event task有效核数失效的问题([!2587](https://gitcode.com/cann/graph-autofusion/pull/2587))。	
-- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品block_sparse_attention blockSparseMask超大shape时导致的uint32_t回绕导致的精度问题([!15196](https://gitcode.com/cann/ops-transformer/pull/15196))。	
-- 修复Atlas A2系列产品allreduce确定性pipeline算法,  在1k数据量下数据切分对齐错误的问题([!6259](https://gitcode.com/cann/hcomm/pull/6259))。	
-- 修复Ascend 950PR&950DT系列产品的Batchsendrecv算子在CCU通信域时部分卡下算子时建链超时的问题([!3803](https://gitcode.com/cann/hccl/pull/3803))。	
-- 修复Ascend 950DT/PR系列产品，在host侧网口down时，rootinfo有host侧roce，跑单机内的集合通信业务通信域初始化失败问题([!6416](https://gitcode.com/cann/hcomm/pull/6416))。	
-- 修复Atlas 推理系列产品上运行 DecoderModel Prefill 时，AllGatherV 的 HCCL CCL buffer 申请失败，导致该算子及后续图节点执行失败([!2366](https://gitcode.com/cann/ascend-transformer-boost/pull/2366))。	
-- 修复Atlas A2系列产品NB算法在数据量切换时，前后Slice变化时仍复用同一FFTS子图导致子图复用失败的问题([!6442](https://gitcode.com/cann/hcomm/pull/6442))。	
-- 修复Atlas A2 训练系列产品和Atlas A2 推理系列产品engram正向算子精度异常的问题([!2046](https://gitcode.com/cann/pto-isa/pull/2046))。	
-- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品，在host hcomm子包版本9.1.0，device hcomm子包版本9.2.0场景，RPING socket建链失败问题([!6475](https://gitcode.com/cann/hcomm/pull/6475))。	
-- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品算子写法采用 if 语句中存在值依赖导致框架 segment fault 的问题([!7392](https://gitcode.com/cann/pypto/pull/7392))。	
-- 修复Atlas A2系列产品和Atlas A3系列产品，FIA_SINK自定义算子性能劣化的问题([!7231](https://gitcode.com/cann/asc-devkit/pull/7231))。	
-- 修复Atlas A2系列产品，Group特性中缺少对Direct类型链路的判断导致AICPU侧尝试解析未申请的Notify资源引发报错的问题([!6235](https://gitcode.com/cann/hcomm/pull/6235))。	
-- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品 AICPU算子缓存未持有protobuf内存，算子执行时UAF导致coredump的问题([!82695](https://gitcode.com/cann/canndev/pull/82695)、[!1126](https://gitcode.com/cann/opbase/pull/1126))。	
-- 修复Ascend 950DT/PR系列产品LI/LI v2/QLI v2算子分页偏移计算乘法结果溢出的问题([!15304](https://gitcode.com/cann/ops-transformer/pull/15304))。	
-- 修复Ascend 950DT/PR系列产品FIA/QFA算子FP8量化场景偶现精度失败问题([!15028](https://gitcode.com/cann/ops-transformer/pull/15028))。	
-- 修复Ascend 950DT/PR系列产品MoeFusedTopK算子aclnn场景部分用例失败的问题([!15019](https://gitcode.com/cann/ops-transformer/pull/15019))。	
+- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品mc2多卡用例torch-extension接口重复编译导致建链超时的问题([!14186](https://gitcode.com/cann/ops-transformer/pull/14186))。
+- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品splitd算子输出datatype推导异常导致的算子执行异常问题([!6777](https://gitcode.com/cann/ops-math/pull/6777))。
+- 修复Ascend 950DT系列产品aclrtMemcpyBatchAsync入参numBatches≥2048执行失败问题([!5888](https://gitcode.com/cann/runtime/pull/5888))。
+- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品Engram forward 算子图优化阶段数据排布变换导致的算子精度问题([!7040](https://gitcode.com/cann/pypto/pull/7040))。
+- 修复Atlas A2系列产品、Atlas A3系列产品推理服务下同一地址多次注册，MR泄漏的问题([!6373](https://gitcode.com/cann/hcomm/pull/6373))。
+- 修复Atlas A2系列产品、Atlas A3系列产品推理服务执行 sleep 拆除 KV 传输链路时，进程异常退出问题([!6182](https://gitcode.com/cann/hcomm/pull/6182))。
+- 修复Ascend 950DT/PR系列产品CMO任务在PROFILING呈现上与老形态不一致的问题([!6027](https://gitcode.com/cann/runtime/pull/6027))。
+- 修复Ascend 950DT/PR系列产品HIXL单边通信纯URMA流程因为选错EID导致建链不通的问题([!1423](https://gitcode.com/cann/hixl/pull/1423))。
+- 修复Ascend 950DT系列产品aclnnEmbeddingRenorm算子精度问题([!13397](https://gitcode.com/cann/ops-nn/pull/13397))。
+- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品，SK任务启动核数异常时，边界场景获取event task有效核数失效的问题([!2587](https://gitcode.com/cann/graph-autofusion/pull/2587))。
+- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品block_sparse_attention blockSparseMask超大shape时导致的uint32_t回绕导致的精度问题([!15196](https://gitcode.com/cann/ops-transformer/pull/15196))。
+- 修复Atlas A2系列产品allreduce确定性pipeline算法,  在1k数据量下数据切分对齐错误的问题([!6259](https://gitcode.com/cann/hcomm/pull/6259))。
+- 修复Ascend 950PR&950DT系列产品的Batchsendrecv算子在CCU通信域时部分卡下算子时建链超时的问题([!3803](https://gitcode.com/cann/hccl/pull/3803))。
+- 修复Ascend 950DT/PR系列产品，在host侧网口down时，rootinfo有host侧roce，跑单机内的集合通信业务通信域初始化失败问题([!6416](https://gitcode.com/cann/hcomm/pull/6416))。
+- 修复Atlas 推理系列产品上运行 DecoderModel Prefill 时，AllGatherV 的 HCCL CCL buffer 申请失败，导致该算子及后续图节点执行失败([!2366](https://gitcode.com/cann/ascend-transformer-boost/pull/2366))。
+- 修复Atlas A2系列产品NB算法在数据量切换时，前后Slice变化时仍复用同一FFTS子图导致子图复用失败的问题([!6442](https://gitcode.com/cann/hcomm/pull/6442))。
+- 修复Atlas A2 训练系列产品和Atlas A2 推理系列产品engram正向算子精度异常的问题([!2046](https://gitcode.com/cann/pto-isa/pull/2046))。
+- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品，在host hcomm子包版本9.1.0，device hcomm子包版本9.2.0场景，RPING socket建链失败问题([!6475](https://gitcode.com/cann/hcomm/pull/6475))。
+- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品算子写法采用 if 语句中存在值依赖导致框架 segment fault 的问题([!7392](https://gitcode.com/cann/pypto/pull/7392))。
+- 修复Atlas A2系列产品和Atlas A3系列产品，FIA_SINK自定义算子性能劣化的问题([!7231](https://gitcode.com/cann/asc-devkit/pull/7231))。
+- 修复Atlas A2系列产品，Group特性中缺少对Direct类型链路的判断导致AICPU侧尝试解析未申请的Notify资源引发报错的问题([!6235](https://gitcode.com/cann/hcomm/pull/6235))。
+- 修复Atlas A2系列产品、Atlas A3系列产品和Ascend 950PR&950DT系列产品 AICPU算子缓存未持有protobuf内存，算子执行时UAF导致coredump的问题([!82695](https://gitcode.com/cann/canndev/pull/82695)、[!1126](https://gitcode.com/cann/opbase/pull/1126))。
+- 修复Ascend 950DT/PR系列产品LI/LI v2/QLI v2算子分页偏移计算乘法结果溢出的问题([!15304](https://gitcode.com/cann/ops-transformer/pull/15304))。
+- 修复Ascend 950DT/PR系列产品FIA/QFA算子FP8量化场景偶现精度失败问题([!15028](https://gitcode.com/cann/ops-transformer/pull/15028))。
+- 修复Ascend 950DT/PR系列产品MoeFusedTopK算子aclnn场景部分用例失败的问题([!15019](https://gitcode.com/cann/ops-transformer/pull/15019))。
 
 以下问题在9.2.1版本修复：
 - 修复Atlas A2系列产品、Atlas A3系列产品NPU 在输出tensor shape维度不合法时缺少校验问题([!13774](https://gitcode.com/cann/ops-transformer/pull/13774))。

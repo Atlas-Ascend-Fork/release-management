@@ -22,8 +22,9 @@ CANN软件版本配套表
 ## 版本兼容性说明
 
 CANN与Ascend HDK版本兼容
-<table style="table-layout: fixed; width: 900px; text-align:center;">
+<table style="table-layout: fixed; width: 1200px; text-align:center;">
   <colgroup>
+    <col style="width: 150px">
     <col style="width: 150px">
     <col style="width: 150px">
     <col style="width: 150px">

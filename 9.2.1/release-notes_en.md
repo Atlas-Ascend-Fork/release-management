@@ -23,8 +23,9 @@ CANN Software Version Mapping Table
 ## Version Compatibility
 
 CANN and Ascend HDK Version Compatibility
-<table style="table-layout: fixed; width: 900px; text-align:center;">
+<table style="table-layout: fixed; width: 1200px; text-align:center;">
   <colgroup>
+    <col style="width: 150px">
     <col style="width: 150px">
     <col style="width: 150px">
     <col style="width: 150px">
