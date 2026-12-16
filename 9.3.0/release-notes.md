@@ -312,7 +312,7 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 | [cann-ops-transformer 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-transformer/tags/v9.3.0) | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hccl 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/hccl/tags/v9.3.0)          | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hixl 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/hixl/tags/v9.3.0)          | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
-| [cann-ras 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ras/tags/v9.3.0)          | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x |
+| [cann-ops-ras 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-ras/tags/v9.3.0)          | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x |
 
 子包独立升级的具体操作请参考[子包独立升级](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/920/softwareinst/instg/instg_0030.html)。要求ops子包版本>=ops组合包版本。
 <!-- npu="950" id3 -->

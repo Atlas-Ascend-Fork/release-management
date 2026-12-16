@@ -316,7 +316,7 @@ The CANN ops package has been decoupled from Toolkit and supports independent up
 | [cann-ops-transformer 9.2.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.2/) | [v9.2.2](https://gitcode.com/cann/ops-transformer/tags/v9.2.2) | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hccl 9.2.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.2/) | [v9.2.2](https://gitcode.com/cann/hccl/tags/v9.2.2)          | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hixl 9.2.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.2/) | [v9.2.2](https://gitcode.com/cann/hixl/tags/v9.2.2)          | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
-| [cann-ras 9.2.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.2/) | [v9.2.2](https://gitcode.com/cann/ras/tags/v9.2.2)          | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x |
+| [cann-ops-ras 9.2.2](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.2.2/) | [v9.2.2](https://gitcode.com/cann/ops-ras/tags/v9.2.2)          | CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x |
 
 For details about independent subpackage upgrade, see [Independent Subpackage Upgrade](https://www.hiascend.com/en/document/detail/CANNCommunityEdition/920/softwareinst/instg/instg_0030.html). The ops subpackage version must be greater than or equal to the ops combination package version.
 

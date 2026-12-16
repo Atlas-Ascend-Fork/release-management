@@ -290,7 +290,7 @@ The CANN ops package has been decoupled from Toolkit and supports independent up
 | [cann-ops-transformer 9.1.1](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.1.1/) | [v9.1.1](https://gitcode.com/cann/ops-transformer/tags/v9.1.1) | CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hccl 9.1.1](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.1.1/) | [v9.1.1](https://gitcode.com/cann/hccl/tags/v9.1.1)          | CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
 | [cann-hixl 9.1.1](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.1.1/) | [v9.1.1](https://gitcode.com/cann/hixl/tags/v9.1.1)          | CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
-| [cann-ras 9.1.1](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.1.1/) | [v9.1.1](https://gitcode.com/cann/ras/tags/v9.1.1)          | CANN 9.1.x<br>CANN 9.0.x |
+| [cann-ops-ras 9.1.1](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.1.1/) | [v9.1.1](https://gitcode.com/cann/ops-ras/tags/v9.1.1)          | CANN 9.1.x<br>CANN 9.0.x |
 
 For the specific operations of independent subpackage upgrade, see [Independent Subpackage Upgrade](https://www.hiascend.com/document/detail/en/CANNCommunityEdition/910/softwareinst/instg/instg_0030.html).
 
