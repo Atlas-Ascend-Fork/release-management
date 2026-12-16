@@ -12,15 +12,16 @@ CANN软件版本配套表
   </tr>
   <tr>
     <td>9.3.0</td>
-    <td><a href="https://www.hiascend.com/hardware/firmware-drivers?ids=d803%2C89dda9ba9de741349efa03687a487678%2C22%2CAArch64%2Conline_Yum">26.2.RC1</a></td>
+    <td><a href="https://www.hiascend.com/hardware/firmware-drivers?ids=d803%2C89dda9ba9de741349efa03687a487678%2C22%2CAArch64%2Conline_Yum">26.3.0</a></td>
   </tr>
 </table>
 
 ## 版本兼容性说明
 
 CANN与Ascend HDK版本兼容
-<table style="table-layout: fixed; width: 1200px; text-align:center;">
+<table style="table-layout: fixed; width: 1350px; text-align:center;">
   <colgroup>
+    <col style="width: 150px">
     <col style="width: 150px">
     <col style="width: 150px">
     <col style="width: 150px">
@@ -33,7 +34,7 @@ CANN与Ascend HDK版本兼容
   <thead>
     <tr>
       <th rowspan="2">CANN</th>
-      <th colspan="7">驱动版本（Ascend HDK）</th>
+      <th colspan="8">驱动版本（Ascend HDK）</th>
     </tr>
     <tr>
       <th>25.0.X</th>
@@ -43,6 +44,7 @@ CANN与Ascend HDK版本兼容
       <th>26.0.RC1/25.7.RC1</th>
       <th>26.1.1</th>
       <th>26.2.RC1</th>
+      <th>26.3.0</th>
     </tr>
   </thead>
   <tbody>
@@ -55,6 +57,7 @@ CANN与Ascend HDK版本兼容
        <td>Y</td>
       <td>Y</td>
       <td>Y</td>
+      <td>Y</td>
     </tr>
     <tr>
       <td>9.0.X</td>
@@ -65,6 +68,7 @@ CANN与Ascend HDK版本兼容
        <td>Y</td>
       <td>Y</td>
       <td>Y</td>
+       <td>Y</td>
     </tr>
     <tr>
       <td>9.1.X</td>
@@ -75,6 +79,7 @@ CANN与Ascend HDK版本兼容
       <td>Y</td>
       <td>Y</td>
       <td>Y</td>
+       <td>Y</td>
     </tr>
      <tr>
       <td>9.2.X</td>
@@ -85,6 +90,18 @@ CANN与Ascend HDK版本兼容
       <td>Y</td>
       <td>Y</td>
       <td>Y</td>
+        <td>Y</td>
+    </tr>
+     <tr>
+      <td>9.3.0</td>
+      <td>N</td>
+      <td>N</td>
+      <td>N</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>Y</td>   
     </tr>
   </tbody>
 </table>
@@ -100,6 +117,7 @@ CANN 9.3.0包含Toolkit包、算子包（ops）、加速库（NNAL）3个组合�
     <tr>
       <th>CANN组合包</th>
       <th>子包名称</th>
+     <th>子包描述</th>
       <th>子包版本号</th>
       <th>架构</th>
     </tr>
@@ -108,183 +126,219 @@ CANN 9.3.0包含Toolkit包、算子包（ops）、加速库（NNAL）3个组合�
     <tr>
       <td rowspan="24">Toolkit</td>
       <td>ascendnpu-ir</td>
+      <td>昇腾MLIR编译底座子包</td>
       <td>2.0.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-acl-extend</td>
+      <td>ACL扩展子包</td>
       <td>9.3.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-aoe</td>
+      <td>AOE调优工具子包</td>
       <td>9.3.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-asc-devkit</td>
+      <td>Ascend C编程语言开发套件子包</td>
       <td><a href="https://gitcode.com/cann/asc-devkit/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-asc-tools</td>
+      <td>Ascend C算子调试工具子包</td>
       <td><a href="https://gitcode.com/cann/asc-tools/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-bisheng-compiler</td>
+      <td>毕昇编译器子包</td>
       <td>9.3.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-dflow-executor</td>
+      <td>Dflow执行器子包</td>
       <td><a href="https://gitcode.com/cann/ge/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-ge-compiler</td>
+      <td>图编译器子包</td>
       <td><a href="https://gitcode.com/cann/ge/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-ge-executor</td>
+      <td>图执行器子包</td>
       <td><a href="https://gitcode.com/cann/ge/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-graph-autofusion</td>
+      <td>图自动融合子包</td>
       <td><a href="https://gitcode.com/cann/graph-autofusion/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-hcomm</td>
+      <td>基础通信库子包</td>
       <td><a href="https://gitcode.com/cann/hcomm/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-metadef</td>
+      <td>基础数据服务子包</td>
       <td><a href="https://gitcode.com/cann/metadef/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-ncs</td>
+      <td>NCS调优工具子包</td>
       <td>9.3.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-npu-runtime</td>
+      <td>NPU运行时子包</td>
       <td><a href="https://gitcode.com/cann/runtime/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-oam-tools</td>
+      <td>运维工具子包</td>
       <td><a href="https://gitcode.com/cann/oam-tools/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-opbase</td>
+      <td>算子基础框架子包</td>
       <td><a href="https://gitcode.com/cann/opbase/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-pto-as</td>
+      <td>PTO虚拟指令汇编器子包</td>
       <td>9.3.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-pto-isa</td>
+      <td>PTO虚拟指令集子包</td>
       <td><a href="https://gitcode.com/cann/pto-isa/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-pypto</td>
+      <td>PyPTO编程范式子包</td>
       <td><a href="https://gitcode.com/cann/pypto/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-simulator</td>
+      <td>仿真工具子包</td>
       <td>9.3.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-tbe-tik</td>
+      <td>TBE算子开发子包</td>
       <td>9.3.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>mindstudio-toolkit</td>
+      <td>MindStudio调试调优工具子包</td>
       <td>26.2.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>pyACL</td>
+      <td>ACL Python接口算子库子包</td>
       <td>9.3.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>test-ops</td>
+      <td>压测算子库子包</td>
       <td>9.3.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td rowspan="10">算子包（ops）</td>
       <td>cann-dvpp</td>
+      <td>数字视觉预处理子包</td>
       <td>9.3.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-opbase</td>
+      <td>算子基础框架子包</td>
       <td><a href="https://gitcode.com/cann/opbase/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-legacy</td>
+      <td>legacy算子库子包</td>
       <td>9.3.0</td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-hccl</td>
+      <td>集合通信算子库子包</td>
       <td><a href="https://gitcode.com/cann/hccl/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>cann-hixl</td>
+      <td>单边通信库子包</td>
       <td><a href="https://gitcode.com/cann/hixl/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-cv</td>
+      <td>cv算子库子包</td>
       <td><a href="https://gitcode.com/cann/ops-cv/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-math</td>
+      <td>math算子库子包</td>
       <td><a href="https://gitcode.com/cann/ops-math/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-nn</td>
+      <td>nn算子库子包</td>
       <td><a href="https://gitcode.com/cann/ops-nn/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-transformer</td>
+      <td>transformer算子库子包</td>
       <td><a href="https://gitcode.com/cann/ops-transformer/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>ops-ras</td>
+      <td>ras算子库子包</td>
       <td><a href="https://gitcode.com/cann/ops-ras/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td rowspan="2">加速库（NNAL）</td>
       <td>atb</td>
+      <td>待补充</td>
       <td><a href="https://gitcode.com/cann/ascend-transformer-boost/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
     <tr>
       <td>sip</td>
+      <td>信号处理领域算子库子包</td>
       <td><a href="https://gitcode.com/cann/sip/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
@@ -297,22 +351,23 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 
 |ops版本  |配套toolkit版本  |
 |--|--|
-| [ascend-cann-ops 9.3.0](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0) | [ascend-cann-toolkit 9.3.0](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0)<br> [ascend-cann-toolkit 9.1.X](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.0.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br>[ascend-cann-toolkit 8.5.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.5.2) |
-| [ascend-cann-ops 9.1.x](https://www.hiascend.com/developer/download/community/result?module=cann) | [ascend-cann-toolkit 9.3.0](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0)<br>[ascend-cann-toolkit 9.1.X](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.0.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br>[ascend-cann-toolkit 8.5.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.5.2) |
-| [ascend-cann-ops 9.0.x](https://www.hiascend.com/developer/download/community/result?module=cann) | [ascend-cann-toolkit 9.3.0](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0)<br>[ascend-cann-toolkit 9.1.X](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.0.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br>[ascend-cann-toolkit 8.5.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.5.2) |
-| [ascend-cann-ops 8.5.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.5.2) | [ascend-cann-toolkit 9.3.0](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0)<br>[ascend-cann-toolkit 9.1.X](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.0.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br>[ascend-cann-toolkit 8.5.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.5.2) |
+| [ascend-cann-ops 9.3.0](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0) | [ascend-cann-toolkit 9.3.0](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0)<br> [ascend-cann-toolkit 9.2.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br>  [ascend-cann-toolkit 9.1.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.0.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br>[ascend-cann-toolkit 8.5.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.5.2) |
+| [ascend-cann-ops 9.2.x](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0) | [ascend-cann-toolkit 9.3.0](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0)<br> [ascend-cann-toolkit 9.2.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br>  [ascend-cann-toolkit 9.1.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.0.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br>[ascend-cann-toolkit 8.5.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.5.2) |
+| [ascend-cann-ops 9.1.x](https://www.hiascend.com/developer/download/community/result?module=cann) | [ascend-cann-toolkit 9.3.0](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0)<br> [ascend-cann-toolkit 9.2.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.1.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.0.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br>[ascend-cann-toolkit 8.5.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.5.2) |
+| [ascend-cann-ops 9.0.x](https://www.hiascend.com/developer/download/community/result?module=cann) | [ascend-cann-toolkit 9.3.0](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0)<br> [ascend-cann-toolkit 9.2.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.1.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.0.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br>[ascend-cann-toolkit 8.5.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.5.2) |
+| [ascend-cann-ops 8.5.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.5.2) | [ascend-cann-toolkit 9.3.0](https://www.hiascend.com/developer/download/community/result?module=cann&cann=9.3.0)<br> [ascend-cann-toolkit 9.2.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.1.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br> [ascend-cann-toolkit 9.0.x](https://www.hiascend.com/developer/download/community/result?module=cann)<br>[ascend-cann-toolkit 8.5.2](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.5.2) |
 
 ### CANN ops组合包内可独立升级子包配套关系
 
 | CANN子包版本                                                 | 版本源码标签                                                 | 配套CANN版本                           |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------------------- |
-| [cann-ops-math 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-math/tags/v9.3.0)      | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
-| [cann-ops-nn 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-nn/tags/v9.3.0)        | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
-| [cann-ops-cv 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-cv/tags/v9.3.0)        | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
-| [cann-ops-transformer 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-transformer/tags/v9.3.0) | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
-| [cann-hccl 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/hccl/tags/v9.3.0)          | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
-| [cann-hixl 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/hixl/tags/v9.3.0)          | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
-| [cann-ops-ras 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-ras/tags/v9.3.0)          | CANN 9.3.0<br>CANN 9.1.x<br>CANN 9.0.x |
+| [cann-ops-math 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-math/tags/v9.3.0)      | CANN 9.3.0<br>CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
+| [cann-ops-nn 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-nn/tags/v9.3.0)        | CANN 9.3.0<br>CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
+| [cann-ops-cv 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-cv/tags/v9.3.0)        | CANN 9.3.0<br>CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
+| [cann-ops-transformer 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-transformer/tags/v9.3.0) | CANN 9.3.0<br>CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
+| [cann-hccl 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/hccl/tags/v9.3.0)          | CANN 9.3.0<br>CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
+| [cann-hixl 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/hixl/tags/v9.3.0)          | CANN 9.3.0<br>CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x<br>CANN 8.5.2 |
+| [cann-ops-ras 9.3.0](https://ascend.devcloud.huaweicloud.com/cann/run/software/9.3.0/) | [v9.3.0](https://gitcode.com/cann/ops-ras/tags/v9.3.0)          | CANN 9.3.0<br>CANN 9.2.x<br>CANN 9.1.x<br>CANN 9.0.x |
 
 子包独立升级的具体操作请参考[子包独立升级](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/920/softwareinst/instg/instg_0030.html)。要求ops子包版本>=ops组合包版本。
 <!-- npu="950" id3 -->
