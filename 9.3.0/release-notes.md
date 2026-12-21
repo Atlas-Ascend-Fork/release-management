@@ -397,20 +397,19 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 <!-- npu="950" id6 -->
 - Ascend 950PR&950DT系列产品适配与场景支持：
 
-  - 新增算子：
-    - MatrixSetDiagV2，支持替换输入张量的单条或多条对角线元素（[!3961](https://gitcode.com/cann/ops-math/pull/3961)）。(参考)
-  - 算子功能增强：
-    - BitwiseAnd系列算子新增int8、uint8、uint32和uint64数据类型支持（[!5573](https://gitcode.com/cann/ops-math/pull/5573)）。(参考)
-
-  - 性能优化：
-
-    - Sort算子排序性能优化，采用ping-pong merge策略（[!5809](https://gitcode.com/cann/ops-math/pull/5809)）。(参考)
 <!-- end id6 -->
 <!-- npu="A3,910b" id7 -->
 - Atlas A2系列产品和Atlas A3系列产品适配与场景支持：
 
+  - 新增算子：
+    - 新增SelectTopk算子，提供指定轴上的最大/最小K元素选择、区间选择和可配置输出（[!7557](https://gitcode.com/cann/ops-math/pull/7557)）。
+    - SortWithIndex算子新增A2A3支持，优化TopK长序列输出有序场景内存和性能（[!7183](https://gitcode.com/cann/ops-math/pull/7183)）。
   - 算子功能增强：
-    - aclnnAngleV2支持非连续输入和输出（[!4897](https://gitcode.com/cann/ops-math/pull/4897)）。(参考)
+    - RadixTopk算子支持输出int64类型，提升多模态场景竞争力（[!6335](https://gitcode.com/cann/ops-math/pull/6335)）。
+    - reduce_sum、reduce_mean算子支持多轴batch一致性，保证RL场景一致性（[!120](https://gitcode.com/cann/ops-batchinvariant/pull/120)）（[!121](https://gitcode.com/cann/ops-batchinvariant/pull/121)）。
+    - aclnnInplaceOne、aclnnInplaceZero支持uint32、uint64，提升接口易用性（[!7014](https://gitcode.com/cann/ops-math/pull/7014)）（[!7016](https://gitcode.com/cann/ops-math/pull/7016)）。
+  - 性能优化：
+    - RadixTopk实现DeepSelect算法优化Topk性能（[!7277](https://gitcode.com/cann/ops-math/pull/7277)）。
 <!-- end id7 -->
 <!-- end id68 -->
 <!-- npu="950" id8 -->
@@ -466,10 +465,10 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
   - 新增算子：
     - MsaIndexScore，支持MSA稀疏块重要性评分（[!9503](https://gitcode.com/cann/ops-transformer/pull/9503)）。(参考)
   - 算子功能增强：
-    - MsaIndexScore前置融合算子decode场景性能优化（[!13514](https://gitcode.com/cann/ops-transformer/pull/13514)）（[!14316](https://gitcode.com/cann/ops-transformer/pull/14316)）。(参考)
-    - GenericBlockSparseAttention算子规格扩展（[!14513](https://gitcode.com/cann/ops-transformer/pull/14513)）。(参考)
+    - FlashAttentionScore算子支持dk != dv，解决算子在dk和dv不等长时由于未pad出现精度问题（[!11562](https://gitcode.com/cann/ops-transformer/pull/11562)）。
   - 性能优化：
-    - Atlas A3系列产品上MoeDistributeDispatchV2优化热点专家负载分配和通信窗口布局，改善Token发送负载均衡及HCCS端口分布（[!9594](https://gitcode.com/cann/ops-transformer/pull/9594)、[!10004](https://gitcode.com/cann/ops-transformer/pull/10004)）。(参考)
+    - FlashAttentionScore算子长序列性能优化（[!14125](https://gitcode.com/cann/ops-transformer/pull/14125)）。
+    - FusedInferAttentionScore算子BSND场景性能优化（[!15037](https://gitcode.com/cann/ops-transformer/pull/15037)）（[!15591](https://gitcode.com/cann/ops-transformer/pull/15591)）（[!17034](https://gitcode.com/cann/ops-transformer/pull/17034)）
 <!-- end id11 -->
 <!-- npu="950" id12 -->
 - Ascend 950PR&950DT系列产品适配与场景支持：
