@@ -480,6 +480,30 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
     - KvQuantSparseFlashAttention的MLA场景性能优化，减少Vector侧计算开销（[!10428](https://gitcode.com/cann/ops-transformer/pull/10428)）。(参考)
 <!-- end id12 -->
 <!-- end id70 -->
+
+<!-- npu="950,A3,910b" id80 -->
+### 领域加速库
+<!-- npu="950,A3,910b" id81 -->
+#### Ascend Signal Processing Boost加速库
+<!-- npu="A3,910b" id82 -->
+- Atlas A2系列产品和Atlas A3系列产品适配与场景支持：
+  - 新增算子：
+    - KaiserWindow原生算子及torch_sip.asd_kaiser_window接口，支持周期窗及对称窗，使用稳定的Bessel计算。（[!285](https://gitcode.com/cann/sip/pull/285)）。(参考)
+  - 性能优化：
+    - 批量矩阵求逆smatinv/sgetri batched算子性能优化，支持torch_sip.npu_inv接口正反向运算。（[!215](https://gitcode.com/cann/sip/pull/215)）。(参考)
+    - 批量小矩阵线性方程组求解solve算子性能优化，支持torch_sip.solve接口正反向运算。（[!227](https://gitcode.com/cann/sip/pull/227)）。(参考)
+<!-- end id82 -->
+<!-- npu="950" id83 -->
+- Ascend 950PR&950DT系列产品适配与场景支持：
+  - 新增算子：
+    - 新增fftshift 2d算子及逆变换ifftshift算子，配套支持torch_sip接口调用（[!214](https://gitcode.com/cann/sip/pull/214)、[!226](https://gitcode.com/cann/sip/pull/226)）。(参考)
+  - 性能优化：
+    - FFT 2D C2C通用短维GEMM路径融合流水性能优化（[!239](https://gitcode.com/cann/sip/pull/239)）。(参考)
+    - FFT 2D C2R/R2C通用2次幂路径及MIX等路径场景性能优化（[!332](https://gitcode.com/cann/sip/pull/332)、[!274](https://gitcode.com/cann/sip/pull/274)、[!230](https://gitcode.com/cann/sip/pull/230)）。(参考)
+<!-- end id83 -->
+<!-- end id81 -->
+<!-- end id80 -->
+
 <!-- npu="950,A3,910b" id71 -->
 ### 图引擎
 <!-- npu="950,A3,910b" id54 -->
