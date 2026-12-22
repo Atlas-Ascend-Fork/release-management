@@ -332,7 +332,7 @@ CANN 9.3.0包含Toolkit包、算子包（ops）、加速库（NNAL）3个组合�
     <tr>
       <td rowspan="2">加速库（NNAL）</td>
       <td>atb</td>
-      <td>待补充</td>
+      <td>Transformer高性能融合算子包</td>
       <td><a href="https://gitcode.com/cann/ascend-transformer-boost/tags/v9.3.0">9.3.0</a></td>
       <td>arm/x86</td>
     </tr>
