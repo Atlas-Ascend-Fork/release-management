@@ -347,8 +347,7 @@ CANN 9.3.0包含Toolkit包、算子包（ops）、加速库（NNAL）3个组合�
 
 ### CANN ops与Toolkit配套关系
 
-CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需求灵活安装。  
-[注意]针对Ascend 950PR&950DT MC2 AI CPU和CCU算子特性，若使用9.3.0版本的ops算子包，需将toolkit包升级到9.3.0版本。
+CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需求灵活安装。
 
 |ops版本  |配套toolkit版本  |
 |--|--|
