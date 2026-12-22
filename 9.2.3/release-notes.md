@@ -2,7 +2,7 @@
 <!-- npu="950,A3,910b,910,310p,310b" id1 -->
 ## 版本下载地址
 
-<a href="https://www.hiascend.com/cann/download?versionId=833&ids=d806%2Ch0501%2Ch0601%2Ch0703&currentTab=0">快速安装地址</a>
+<a href="https://www.hiascend.com/cann/download?versionId=844&ids=d806%2Ch0501%2Ch0601%2Ch0702&currentTab=0">快速安装地址</a>
 
 ## 版本配套说明
 
