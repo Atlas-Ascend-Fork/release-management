@@ -779,6 +779,12 @@ A new toolchain is added, supporting command-line compilation, PTO ISA specifica
 - Deprecated the v1 to v4 APIs and provided corresponding replacement APIs ([!3710](https://gitcode.com/cann/asc-devkit/pull/3710)).
 - Deprecated the `asc_get_block_num` and `asc_get_block_idx` APIs, guiding users to use compiler keywords ([!5216](https://gitcode.com/cann/asc-devkit/pull/5216)).
 
+#### General Syntax
+
+- Incompatible change
+
+  Constraint added: For Ascend 950PR and Ascend 950DT products, functions called by device-side `constexpr` functions in SIMD and mixed SIMD/SIMT programming scenarios must be marked as `constexpr` or `__callee__`. Otherwise, the compiler issues a warning; in future versions, this will become a compilation error. For coding guidance, see [constexpr Function Call Constraints](https://gitcode.com/cann/asc-devkit/blob/275764718890fafa9d280fb578cc0524be65eddd/docs/zh/guide/technical_appendix/cpp_standard_support/cpp_language_restrictions/general_restrictions.md#constexpr%E5%87%BD%E6%95%B0%E7%9A%84%E8%B0%83%E7%94%A8%E7%BA%A6%E6%9D%9F).
+
 ### Runtime
 
 **The following directories, files, and APIs are marked as deprecated in CANN 9.2.0 and are planned for removal in versions after September 30, 2027.**

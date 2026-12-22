@@ -264,6 +264,14 @@ CANN 9.3.0-beta.1包含Toolkit包、算子包（ops）、加速库（NNAL）3个
 - 废弃特性为当前版本标记为废弃特性，未来版本即将下线的特性。
 - 本节中的${install_path}请替换为CANN软件安装路径。
 
+### 算子编程
+
+#### 通用语法
+
+- 不兼容变更
+
+  自CANN 9.2.0起，在 Ascend 950PR 和 Ascend 950DT 系列产品的 SIMD 及 SIMD 与 SIMT 混合编程场景中，Device 侧 `constexpr` 函数调用的子函数必须标记为 `constexpr` 或 `__callee__`，否则编译器将产生告警，后续版本将升级为编译报错。相关代码写法请参考[《constexpr 函数的调用约束》](https://gitcode.com/cann/asc-devkit/blob/275764718890fafa9d280fb578cc0524be65eddd/docs/zh/guide/technical_appendix/cpp_standard_support/cpp_language_restrictions/general_restrictions.md#constexpr%E5%87%BD%E6%95%B0%E7%9A%84%E8%B0%83%E7%94%A8%E7%BA%A6%E6%9D%9F)。
+
 ### 运行时
 
 **以下目录、文件和接口等在CANN 9.1.0中被标记为废弃，计划在2027.6.30之后的版本删除。**
