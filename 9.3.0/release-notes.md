@@ -380,14 +380,19 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 ## 新增特性
 
 ### 公共模块
-<!-- npu="950,A3" id5 -->
-- CPU性能调优：
-  - msboost自适应绑核工具支持按照NPU->CPU 拓扑亲和性绑核([!65](https://gitcode.com/Ascend/msboost/pull/65))。(参考)
 - CANN适配不同昇腾硬件产品，新增OS兼容性支持：
-  - Atlas 900 A3 SuperPoD超节点适配ctyunos-2-25.05、Debian12.0。（参考）
+<!-- npu="950,A3" id5 -->
+  - Atlas 350 加速卡适配Ubuntu 22.04（5.15.0-100-generic 内核）、openEuler 24.03 LTS SP3。
+  - Atlas 850E超节点适配BCLinux 25。
+  - Atlas 950 SuperPoD超节点、Atlas 850超节点、Atlas 850E超节点适配CTYunOS 25.07。
+  - Atlas 950 UBX适配Velinux2.0（5.15.152.ve.7u4 内核）。
+  - Atlas 950 SuperPoD超节点适配Ubuntu 24.04（kernel-6.6.0-145.3.34.165.oe2403sp3.aarch64内核）。
+  - Atlas 950 SuperPoD超节点、Atlas 850超节点、Atlas 850E超节点适配openEuler 24.03 LTS SP3（kernel-6.6.0-145.3.34.165 内核）。
+  - Atlas 950 SuperPoD超节点适配Kylin V11。
+  - Atlas 900 A3 SuperPoD超节点、Atlas 800I A3、Atlas 800T A3适配openEuler 24.03 LTS SP3。
 <!-- end id5 -->
-<!-- npu="950,A3,910b,910,310p,310b" id67 -->
-- PyACL开源至runtime，详细信息请见[runtime](https://gitcode.com/cann/runtime/tree/master/python)。(参考)
+<!-- npu="910b" id67 -->
+  - Atlas 800I A2适配openEuler 24.03 LTS SP3。
 <!-- end id67 -->
 
 ### 算子库
