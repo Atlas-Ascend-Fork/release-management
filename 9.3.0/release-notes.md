@@ -425,6 +425,8 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 
     - BatchMultiClassNonMaxSuppression，支持按Batch和类别执行非极大值抑制（[!1176](https://gitcode.com/cann/ops-cv/pull/1176)）。(参考)
 
+    - CIOU，新增ascend C实现，并开放bBoxes数目为1024倍数的限制（[!2494](https://gitcode.com/cann/ops-cv/pull/2494)）。
+
   - 算子功能增强：
 
     - CombinedNonMaxSuppression新增FP16数据类型支持，放宽iouThreshold值域及候选框数量限制（[!1627](https://gitcode.com/cann/ops-cv/pull/1627)）。(参考)
@@ -432,6 +434,10 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
   - 性能优化：
 
     - CombinedNonMaxSuppression优化归约、数据搬运和Workspace使用，提升目标检测后处理性能（[!1712](https://gitcode.com/cann/ops-cv/pull/1712)）。(参考)
+
+  - 新增特性：
+
+    - ONNX插件消除对protobuf的依赖（[!1414](https://gitcode.com/cann/ops-cv/pull/1414)、[!2026](https://gitcode.com/cann/ops-cv/pull/2026)、[!2027](https://gitcode.com/cann/ops-cv/pull/2027)、[!2028](https://gitcode.com/cann/ops-cv/pull/2028)）。
 <!-- end id8 -->
 
 #### opbase库
