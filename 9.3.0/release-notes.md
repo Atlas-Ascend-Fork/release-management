@@ -830,6 +830,20 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 | ASCEND_SLOG_PRINT_TO_STDOUT环境变量 | ASCEND_LOG_PRINT_TO_STDOUT环境变量 |
 <!-- end id38 -->
 <!-- npu="950,A3,910b" id76 -->
+
+
+## 已知问题
+
+问题一：相同的卡数在跨超集合通信2MB~33MB小包场景下，Ascend 950PR&950DT系列产品相比Atlas A3系列产品AllToAll算子性能存在劣化
+【引入版本】CANN 9.2.0
+【缺陷影响】跨超场景，AllToAll算子小包性能非最优
+【规避方案】不涉及
+
+问题二：多线程调用aclrtSetDeviceFlags接口设置流同步行为模式场景时，若stream超过1024，业务进程会卡住
+【引入版本】CANN 9.2.0
+【缺陷影响】极端异常场景，出现概率极低
+【规避方案】业务侧Kill进程即可
+
 ## 已修复问题
 
 以下问题在9.3.0版本修复：
