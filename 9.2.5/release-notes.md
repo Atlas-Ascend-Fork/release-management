@@ -482,7 +482,10 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 - 修复Ascend 950PR&950DT系列产品在多线程下开启自动融合的断图功能时，断图符号推导不能读取ge.socVersion的问题([!6489](https://gitcode.com/cann/ge/pull/6489))。
 - 修复Ascend 950PR&950DT系列产品在NDR模式通信场景下，跨超节点host DPU（RoCE）由于时序异常导致偶现精度异常的问题([!4613](https://gitcode.com/cann/hccl/pull/4613))。
 - 修复Ascend 950PR&950DT系列产品在多线程开启下概率性出现segment fault的问题([!7162](https://gitcode.com/cann/hcomm/pull/7162))。
-<!-- end id6 -->
+  <!-- end id6 -->
+  <!-- npu="A3" id45 -->
+- 修复Atlas A3系列产品GCC版本升级后在推理场景下出现的概率掉卡问题。
+  <!-- end id45 -->
 <!-- end id3 -->
 
 <!-- npu="950,A3,910b" id7 -->
