@@ -473,6 +473,10 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
     - RecurrentKda面向解码和多Token预测（MTP）场景，在短序列递归前向计算中支持变长输入和MTP状态槽位复用（[!10250](https://gitcode.com/cann/ops-transformer/pull/10250)）。
     - FlashAttentionScore算子支持dk != dv，解决算子在dk和dv不等长时由于未pad出现精度问题（[!11562](https://gitcode.com/cann/ops-transformer/pull/11562)）。
     - MlaPrologV3在W8A8C8量化场景下支持`rope_head_dim=0`、`nope_head_dim=256`的组合（[!14225](https://gitcode.com/cann/ops-transformer/pull/14225)）。
+    - GenericBlockSparseAttention算子规格扩展（[!14513](https://gitcode.com/cann/ops-transformer/pull/14513)）。
+    - GenericBlockSparseAttention算子支持INT8量化（[!15366](https://gitcode.com/cann/ops-transformer/pull/15366)）。
+    - GenericBlockSparseAttention算子支持union模式（[!15473](https://gitcode.com/cann/ops-transformer/pull/15473)）。
+    - AttentionUpdate算子支持单个tensor输入和非连续（[!14910](https://gitcode.com/cann/ops-transformer/pull/14910)）。
   - 性能优化：
     - FlashAttentionScore算子长序列性能优化（[!14125](https://gitcode.com/cann/ops-transformer/pull/14125)）。
     - FusedInferAttentionScore算子BSND场景性能优化（[!15037](https://gitcode.com/cann/ops-transformer/pull/15037)）（[!15591](https://gitcode.com/cann/ops-transformer/pull/15591)）（[!17034](https://gitcode.com/cann/ops-transformer/pull/17034)）
@@ -485,8 +489,17 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
   - 算子功能增强：
     - RecurrentKda面向解码和多Token预测（MTP）场景，在短序列递归前向计算中支持变长输入和MTP状态槽位复用（[!10250](https://gitcode.com/cann/ops-transformer/pull/10250)）。
     - MsaIndexScore新增FP8场景及KV Cache首轴非连续输入支持（[!11876](https://gitcode.com/cann/ops-transformer/pull/11876)）。(参考)
+    - GenericBlockSparseAttention算子规格扩展（[!14151](https://gitcode.com/cann/ops-transformer/pull/14151)）。
+    - GenericBlockSparseAttention算子支持MXFP4量化（[!15775](https://gitcode.com/cann/ops-transformer/pull/15775)）。
+    - GenericBlockSparseAttention算子支持MXFP8量化（[!15673](https://gitcode.com/cann/ops-transformer/pull/15673)）。
+    - GenericBlockSparseAttention算子支持A8C4量化（[!15959](https://gitcode.com/cann/ops-transformer/pull/15959)）。
+    - GenericBlockSparseAttention算子支持union模式（[!15473](https://gitcode.com/cann/ops-transformer/pull/15473)）。
+    - BlockSparseAttention算子支持HIFP8量化（[!12829](https://gitcode.com/cann/ops-transformer/pull/12829)）。
+    - BlockSparseAttention算子支持MXFP8量化（[!12238](https://gitcode.com/cann/ops-transformer/pull/12238)）。
+    - AttentionUpdate算子支持单个tensor输入和非连续（[!14910](https://gitcode.com/cann/ops-transformer/pull/14910)）。
   - 性能优化：
     - KvQuantSparseFlashAttention的MLA场景性能优化，减少Vector侧计算开销（[!10428](https://gitcode.com/cann/ops-transformer/pull/10428)）。(参考)
+    - GenericBlockSparseAttention算子FP8性能优化（[!15776](https://gitcode.com/cann/ops-transformer/pull/15776)）。
 <!-- end id12 -->
 <!-- end id70 -->
 
