@@ -371,12 +371,27 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 
 子包独立升级的具体操作请参考[子包独立升级](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/920/softwareinst/instg/instg_0030.html)。要求ops子包版本>=ops组合包版本。
 <!-- end id21 -->
-<!-- npu="950" id3 -->
 ## 关键特性
 
-- **面向Ascend 950PR&950DT系列产品新增CANNBot-DSL，具有Agent-Friendly属性，基于Agent可以完成高性能复杂算子的开发。CANNBot-DSL由框架完成同步插入/NBuffer等复杂操作，同时可显式控制内存管理、流水排布等高性能优化方案。（CANNBot-DSL是尝鲜版本，接口为实验性接口，后续存在变更可能）**(参考)
-- **ACL Graph 支持 External Event 动态更新与计时。更新后的事件在下一次图重放时生效，用户可测量两个计时事件之间的耗时。点击[查看详情](https://gitcode.com/cann/runtime/pull/4829)。**(参考)
-<!-- end id3 -->
+<!-- npu="A3,910b" id84 -->
+- **长上下文稀疏注意力优化：** <term>Atlas A2系列产品</term>和<term>Atlas A3系列产品</term>支持两级稀疏索引，先筛选相关 KV 块，再在候选块内选取 Token，缩小索引搜索范围，降低长上下文场景的索引计算开销。查看[两级稀疏索引](https://gitcode.com/cann/ops-transformer/blob/9.3.0/attention/quant_sparse_lightning_indexer/docs/aclnnQuantSparseLightningIndexer.md)。
+<!-- end id84 -->
+
+<!-- npu="950,A3,910b" id89 -->
+- **大词表训练内存优化：** <term>Atlas A2系列产品</term>、<term>Atlas A3系列产品</term>和<term>Ascend 950PR&950DT系列产品</term>支持分块计算交叉熵和隐状态梯度，无需生成完整的词表得分张量，降低大词表模型训练时的峰值内存占用。查看[分块损失计算](https://gitcode.com/cann/ops-nn/blob/9.3.0/loss/chunk_loss/docs/aclnnChunkLoss.md)。
+<!-- end id89 -->
+
+<!-- npu="950" id85 -->
+- **低精度训练与推理能力扩展：** <term>Ascend 950PR&950DT系列产品</term>扩展了 LLM 和多模态模型的低精度计算能力。前向计算可将矩阵乘或 MoE 门控激活与再量化融合，减少中间结果写回内存。视频生成等采用块稀疏注意力的场景支持 MXFP8 计算；采用 MLA 的 LLM 可使用 FP8 或 HiFloat8 格式的 KV Cache，降低推理缓存占用。模型部署时，权重预处理支持更多 INT8、FP8 和 FP4 格式。查看[量化矩阵乘融合](https://gitcode.com/cann/ops-nn/blob/9.3.0/matmul/quant_matmul_activation_quant/docs/aclnnQuantMatmulActivationQuantV2.md)、[MoE 门控量化](https://gitcode.com/cann/ops-nn/blob/9.3.0/quant/situ_glu_group_quant/docs/aclnnSituGluGroupQuant.md)、[块稀疏注意力](https://gitcode.com/cann/ops-transformer/blob/9.3.0/attention/block_sparse_attention/docs/torchapi_block_sparse_attention.md)、[量化 MLA](https://gitcode.com/cann/ops-transformer/blob/9.3.0/attention/quant_flash_mla/docs/torchapi_quant_flash_mla.md)和[权重预处理](https://gitcode.com/cann/ops-math/blob/9.3.0/conversion/weight_quant_preprocess/docs/aclnnWeightQuantPreprocess.md)。
+<!-- end id85 -->
+
+<!-- npu="950,A3,910b" id86 -->
+- **新型 LLM 架构算子支持：** 简化多路残差和条件记忆模块的接入。<term>Atlas A2系列产品</term>、<term>Atlas A3系列产品</term>和<term>Ascend 950PR&950DT系列产品</term>支持在 mHC 正向和反向计算中复用上一层的预混合系数。<term>Ascend 950PR&950DT系列产品</term>还支持对 Engram 查表得到的记忆特征执行门控运算，再写入残差流。查看[mHC 多路残差](https://gitcode.com/cann/ops-transformer/blob/9.3.0/mhc/mhc_pre_sinkhorn/docs/aclnnMhcPreSinkhornV2.md)和[Engram 条件记忆](https://gitcode.com/cann/ops-transformer/blob/9.3.0/engram/engram_gate/docs/aclnnEngramGate.md)。
+<!-- end id86 -->
+
+<!-- npu="950" id88 -->
+- **大规模集群通信优化：** <term>Ascend 950PR&950DT系列产品</term>支持多 root 建链，分摊大通信域的初始化压力；新增对称内存接口，支持在 Host 侧获取 Device 侧 LD/ST 对称内存指针；多个通信域可共享 `cclBuffer`，降低 HBM 占用。设备资源允许且 HCOMM 版本配套时，`AlltoAllV` 可自动扩充 CCU 调度资源，减少回退到 AI CPU 的情况。查看[多 root 建链](https://gitcode.com/cann/hcomm/blob/9.3.0/docs/zh/api_ref/comm_mgr_c/HcclCommInitRootInfoScalable.md)、[对称内存新接口](https://gitcode.com/cann/hcomm/blob/7d690467511e95809013a70156aee15ef6128143/docs/zh/api_ref/comm_mgr_c/HcclSymWinGetPeerDevicePointer.md)、[跨通信域共享 cclBuffer](https://gitcode.com/cann/hcomm/blob/c7b765664bd3fb081bfc33c2da6d2f282a1a74a7/docs/zh/api_ref/comm_mgr_c/data_type_definition/HcclCommConfig.md)和[CCU 自动扩容](https://gitcode.com/cann/hccl/blob/9.3.0/docs/zh/user_guide/hccl_env/HCCL_OP_EXPANSION_MODE.md)。
+<!-- end id88 -->
 
 ## 新增特性
 
