@@ -458,6 +458,7 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
   - 新增算子：
     - UnionSparseGen，面向MiniMax稀疏注意力（MSA）推理前处理，将同一请求内相邻Query选中的KV块合并去重，输出块索引、有效块数和逐Token可见性掩码（[!14010](https://gitcode.com/cann/ops-nn/pull/14010)）。
     - FusedSgd，将SGD更新过程中分散的梯度缩放、权重衰减、动量更新、参数赋值等多个细粒度操作融合为单个NPU Kernel执行（[!6220](https://gitcode.com/cann/ops-nn/pull/6220)）。(参考)
+    - ChunkLoss、ChunkLossGrad，大词表分块交叉熵损失的正向与反向融合算子，提供arch22实现（[!14705](https://gitcode.com/cann/ops-nn/pull/14705)、[!14125](https://gitcode.com/cann/ops-nn/pull/14125)）。(参考)
   - 算子功能增强：
     - aclnnInplaceIndexFill在原有FP16等数据类型的基础上，新增对INT8、UINT8和DOUBLE的支持（[!14101](https://gitcode.com/cann/ops-nn/pull/14101)）。
     - aclnnAddmm/Baddbmm/AddmmWeightNz 支持需要broadcast的bias输入（[!8446](https://gitcode.com/cann/ops-nn/pull/8446)、[!8784](https://gitcode.com/cann/ops-nn/pull/8784)）。(参考)
@@ -468,10 +469,21 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
   - 新增算子：
     - UnionSparseGen，面向MiniMax稀疏注意力（MSA）推理前处理，将同一请求内相邻Query选中的KV块合并去重，输出块索引、有效块数和逐Token可见性掩码（[!14010](https://gitcode.com/cann/ops-nn/pull/14010)）。
     - SituGlu，SiTU门控线性单元（SiTU Gated Linear Unit）激活函数，将输入沿指定维度切分为门控（gate）与上路径（up）两半并按SiTU公式计算输出（[!8651](https://gitcode.com/cann/ops-nn/pull/8651)）。(参考)
+    - SituGluGroup、SituGluGroupGrad，SiTU门控线性单元（SiTU Gated Linear Unit）分组激活函数及其反向梯度计算，支持weight和group_index分组输入（[!14279](https://gitcode.com/cann/ops-nn/pull/14279)、[!14085](https://gitcode.com/cann/ops-nn/pull/14085)）；SituGluGroupQuant，面向MoE分组场景，将稀疏SiTU门控激活与MXFP8尾轴动态量化融合为单个算子（[!14388](https://gitcode.com/cann/ops-nn/pull/14388)）。(参考)
+    - GemmSymm，对称矩阵乘算子，计算Y=α×(A@B)+β×C，由调用方保证A与B的乘积为对称阵，支持FLOAT16、BFLOAT16（[!14536](https://gitcode.com/cann/ops-nn/pull/14536)）。(参考)
+    - ChunkLoss、ChunkLossGrad，大词表分块交叉熵损失的正向与反向融合算子，提供arch35实现（[!14705](https://gitcode.com/cann/ops-nn/pull/14705)、[!14125](https://gitcode.com/cann/ops-nn/pull/14125)）。(参考)
   - 算子功能增强：
-    - QuantBatchMatmulV4伪量化MX A8W4、TCG A8W4适配Blaze（[!7921](https://gitcode.com/cann/ops-nn/pull/7921)、[!9840](https://gitcode.com/cann/ops-nn/pull/9840)）。(参考)
+    - QuantBatchMatmulV4伪量化TCG A8W4适配Blaze（[!9840](https://gitcode.com/cann/ops-nn/pull/9840)）。(参考)
+    - BatchNormGradV3在Ascend 950上支持推理模式（is_training=false）按output_mask融合计算dx、dweight、dbias，替代小算子组合（[!19448](https://gitcode.com/cann/ops-nn/pull/19448)）。(参考)
+    - DynamicMxQuant支持Ascend 950 scale_alg=3的NVFP4 block16量化，每16个元素生成E2M1数据及E4M3FN scale，支持FP16/BF16输入与rint、round、floor三种舍入模式（[!13691](https://gitcode.com/cann/ops-nn/pull/13691)）。(参考)
+    - QuantMatmulActivationQuant新增SiLU融合量化模式，支持MXFP8量化（[!11505](https://gitcode.com/cann/ops-nn/pull/11505)）。(参考)
+    - AddLayerNormQuantV2的Ascend 950实现支持static perTensor量化（[!12797](https://gitcode.com/cann/ops-nn/pull/12797)）；LayerNorm、LayerNormV3/V4、RmsNorm的Regbase路径新增转置、空归约及多核切R等模板（[!11959](https://gitcode.com/cann/ops-nn/pull/11959)）。(参考)
+    - MatmulV3在左右矩阵输入满足2D/FP32/ND且未开启HF32条件时默认开启FP32 Vector高精度模式，可通过aclnnMatmulGetWorkspaceSize的cubeMathType=0（KEEP_DTYPE）、torch_npu.npu.matmul.cube_math_type=KEEP_DTYPE、GE IR的opImplMode=0x2或op_impl_mode.ini切换至FP32 Cube高性能模式（[MatmulV3 FP32精度配置](https://gitcode.com/cann/ops-nn/blob/master/matmul/mat_mul_v3/docs/MatmulV3Fp32Precision.md)）。(参考)
   - 性能优化：
-    - QuantBatchMatmulV3 MX场景优化tiling，覆盖base block负载均衡、scale在L1全载和4-buffer选择（[!6498](https://gitcode.com/cann/ops-nn/pull/6498)）。(参考)
+    - Foreach系列算子Ascend 950性能优化：新增或迁移RegBase平坦实现、采用误差补偿0-ULP模式并优化长尾小张量与标量列表批量处理（[!15869](https://gitcode.com/cann/ops-nn/pull/15869)、[!17466](https://gitcode.com/cann/ops-nn/pull/17466)）。(参考)
+    - DuaQuantizeAddLayerNorm在Ascend 950上引入行块向量化kernel，减少逐行处理与重复搬运（[!16721](https://gitcode.com/cann/ops-nn/pull/16721)）；L2Normalize优化Ascend 950非末轴归约的短行搬运与多核切分（[!18272](https://gitcode.com/cann/ops-nn/pull/18272)）。(参考)
+    - LSTM/GRU系列算子优化：LstmBlockCell重构流量模型tiling、引入双缓冲流水与二分树归并，大shape中位加速2.2x（[!11417](https://gitcode.com/cann/ops-nn/pull/11417)）；GruGrad重写A5反向实现，内核耗时降低约55%（[!12653](https://gitcode.com/cann/ops-nn/pull/12653)）。(参考)
+    - ChunkLoss优化Ascend 950性能并默认采用确定性实现，dZ打包为NZ经共享L1传递给AIC，logits与dH的GEMM分块复用L0A并保留L0B双缓冲（[!17429](https://gitcode.com/cann/ops-nn/pull/17429)）。(参考)
 <!-- end id10 -->
 <!-- end id69 -->
 <!-- npu="950,A3,910b" id70 -->
