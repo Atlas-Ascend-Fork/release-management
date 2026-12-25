@@ -479,6 +479,8 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
     - MsaIndexScore，支持对MiniMax稀疏注意力（MSA）中的稀疏块进行重要性评分（[!9503](https://gitcode.com/cann/ops-transformer/pull/9503)）。
     - text_gated_residual算子，融合分组RMSNorm、低秩down/SiLU/up、sigmoid 混合和可选inject，输出mixed（[!15380](https://gitcode.com/cann/ops-transformer/pull/15380)）。
     - text_gated_residual_grad算子，根据混合输出和注入输出的上游梯度，以及前向保存的张量，计算输入x和权重wDown、wUp、wGate、gamma 的梯度。（[!15084](https://gitcode.com/cann/ops-transformer/pull/15084)）。
+    - CompressorGrad，Compressor算子的反向，计算输入X、权重W_KV/W_Gate与位置编码Ape的梯度（[!13295](https://gitcode.com/cann/ops-transformer/pull/13295)）。
+    - SparseFlashMlaSoftmaxL1Norm，计算SparseFlashMla注意力的Softmax L1Norm结果，支持Compressed Attention及Sparse Compressed Attention场景（[!16141](https://gitcode.com/cann/ops-transformer/pull/16141)）。
   - 算子功能增强：
     - RecurrentKda面向解码和多Token预测（MTP）场景，在短序列递归前向计算中支持变长输入和MTP状态槽位复用（[!10250](https://gitcode.com/cann/ops-transformer/pull/10250)）。
     - FlashAttentionScore算子支持dk != dv，解决算子在dk和dv不等长时由于未pad出现精度问题（[!11562](https://gitcode.com/cann/ops-transformer/pull/11562)）。
@@ -496,6 +498,10 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
     - SparseFlashMla支持TopkIndex=2051（[!15876](https://gitcode.com/cann/ops-transformer/pull/15876)）。
     - SMLA算子支持CSA cmpRatio=1/2（[!12160](https://gitcode.com/cann/ops-transformer/pull/12160)）。
     - QuantSparseFlashAttention算子支持rope dim=0/lse/首轴非连续（[!15894](https://gitcode.com/cann/ops-transformer/pull/15894)）。
+    - SFAG算子N1支持1~128泛化（[!15974](https://gitcode.com/cann/ops-transformer/pull/15974)）。
+    - SparseLightningIndexerGradKLLoss算子N1支持1~128泛化（[!15852](https://gitcode.com/cann/ops-transformer/pull/15852)）。
+    - SparseFlashMlaGrad算子支持TopkIndex=2051（[!14136](https://gitcode.com/cann/ops-transformer/pull/14136)）。
+    - GenericBlockSparseAttentionGrad算子新增QSA语义，支持q_gather_kv和尾轴必选逻辑（[!14124](https://gitcode.com/cann/ops-transformer/pull/14124)）。
   - 性能优化：
     - FlashAttentionScore算子长序列性能优化（[!14125](https://gitcode.com/cann/ops-transformer/pull/14125)）。
     - FusedInferAttentionScore算子BSND场景性能优化（[!15037](https://gitcode.com/cann/ops-transformer/pull/15037)）（[!15591](https://gitcode.com/cann/ops-transformer/pull/15591)）（[!17034](https://gitcode.com/cann/ops-transformer/pull/17034)）
@@ -518,6 +524,10 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
     - BlockSparseAttention算子支持MXFP8量化（[!12238](https://gitcode.com/cann/ops-transformer/pull/12238)）。
     - AttentionUpdate算子支持单个tensor输入和非连续（[!14910](https://gitcode.com/cann/ops-transformer/pull/14910)）。
     - mrope算子mrope_section属性支持[8,12,12][16,16,16,16]，cachemode支持0和1（[!15228](https://gitcode.com/cann/ops-transformer/pull/15228)）。
+    - GenericBlockSparseAttentionGrad算子支持确定性计算（[!16039](https://gitcode.com/cann/ops-transformer/pull/16039)）。
+    - GenericBlockSparseAttentionGrad算子新增QSA语义，支持q_gather_kv和尾轴必选逻辑（[!14124](https://gitcode.com/cann/ops-transformer/pull/14124)）。
+    - BlockSparseAttentionGrad算子支持HiF8量化（[!15653](https://gitcode.com/cann/ops-transformer/pull/15653)）。
+    - BlockSparseAttentionGrad算子支持确定性计算（[!11715](https://gitcode.com/cann/ops-transformer/pull/11715)）。
   - 性能优化：
     - GenericBlockSparseAttention算子FP8性能优化（[!15776](https://gitcode.com/cann/ops-transformer/pull/15776)）。
 <!-- end id12 -->
