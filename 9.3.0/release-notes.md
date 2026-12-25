@@ -566,13 +566,16 @@ CANN ops包已与Toolkit解耦，支持独立升级，用户可根据使用需�
 <!-- npu="950,A3,910b" id54 -->
 #### 图模式
 
-- 新增自定义Pass开发和自定义算子开发的Python API，支持在Python环境下编写自定义Pass及接入自定义算子。([!4147](https://gitcode.com/cann/ge/pull/4147)、[!4254](https://gitcode.com/cann/ge/pull/4254)、[!4388](https://gitcode.com/cann/ge/pull/4388))(参考)
+- 新增支持输入拷贝与计算Overlap，避免静态图下同步拷贝浪费前序计算覆盖H2D的时间窗口，提升输入多场景的整体性能（[!5187](https://gitcode.com/cann/ge/pull/5187)、[!5228](https://gitcode.com/cann/ge/pull/5228)）。
+- 新增支持OM2离线模型格式，编译期生成模型专属C++加载执行代码并打包为可解压查看的ZIP，结构透明可读、加载更快、依赖更小，且沿用aclmdl接口（[!819](https://gitcode.com/cann/ge/pull/819)、[!4974](https://gitcode.com/cann/ge/pull/4974)）。
+- 新增支持自动融合ATC离线场景输入动态shape，编译期产出主执行体与兜底执行体并写入同一OM，运行期按guard命中安全选路，未命中时无感回退（[!5748](https://gitcode.com/cann/ge/pull/5748)、[!5859](https://gitcode.com/cann/ge/pull/5859)）。
 <!-- end id54 -->
 <!-- npu="950" id55 -->
 #### 自动融合
 
-- 新增支持inductor开启自动融合能力，支持view类算子（transpose/slice/broadcast）、泛Norm类算子、elementwise类算子、Concat算子、CV融合。([!1654](https://gitcode.com/cann/graph-autofusion/pull/1654)、[!1250](https://gitcode.com/cann/graph-autofusion/pull/1250)、[!2689](https://gitcode.com/cann/ge/pull/2689)、[!1626](https://gitcode.com/cann/graph-autofusion/pull/1626)、[!1700](https://gitcode.com/cann/graph-autofusion/pull/1700))
-(参考)
+- 新增支持VV融合能力增强，支持Gather与Norm类算子融合及多gather水平融合（[!2329](https://gitcode.com/cann/graph-autofusion/pull/2329)、[!3030](https://gitcode.com/cann/graph-autofusion/pull/3030)）。
+- 新增支持CV融合能力增强，Inductor+tf路径支持MatMul输出n轴broadcast融合（动静态）与m轴全载融合（静态shape），tf路径支持动态shape CV融合，Inductor支持gmm+relu融合（[!4065](https://gitcode.com/Ascend/torchair/pull/4065)、[!2842](https://gitcode.com/cann/graph-autofusion/pull/2842)、[!2779](https://gitcode.com/cann/graph-autofusion/pull/2779)）。
+- 新增支持编译性能和调度性能优化，Inductor路径VV融合launch方式与<<<>>>解耦，CV场景支持改用rtlaunch（[!2509](https://gitcode.com/cann/graph-autofusion/pull/2509)、[!2591](https://gitcode.com/cann/graph-autofusion/pull/2591)）。
 <!-- end id55 -->
 <!-- end id71 -->
 <!-- npu="950" id25 -->
